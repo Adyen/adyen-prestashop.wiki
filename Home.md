@@ -127,5 +127,15 @@ Fill out the following fields:
 | Adyen checkout styling| Enable to include the default Adyen styling in the checkout page. Disable to customize the styling of the checkout page. |
 | Integrator Name| The name of the system integrator, in case you are using one.|
 
+## Set up translations
 
+1. In your PrestaShop back office, go to:
+2. **Localization** > **Translations** if you are using version 1.6 of PrestaShop.
+3. **International** > **Translations** if you are using version 1.7 of PrestaShop
+4. Under **Type of translation** select **Installed modules translations**.
+5. If you are using version 1.7 of PrestaShop select the Adyen module.
+6. Identify the language to be modified and select **Modify**.
+7. After modifying a translation select **Save and stay** or **Save**.
+
+`If an original translation contains special syntax, such as %d or %s, the modified translation should also contain the same special syntax.`
 
