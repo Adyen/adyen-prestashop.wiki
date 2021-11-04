@@ -104,7 +104,7 @@ In your PrestaShop back office, go to:
 In the **Payment** section, find **Adyen** and select **Configure**.
 Fill out the following fields:
 
-| Field  | Description |
+| **Field**  | **Description** |
 | ------------- | ------------- |
 | Merchant Account  | Name of your Adyen merchant account for which the payments will be processed.  |
 | Test/Production Mode	 | Select whether you want to use test or production (live) mode.  |
@@ -112,7 +112,17 @@ Fill out the following fields:
 | Notification Password | This can be any password, as long as it matches the password for basic authentication that you entered in your Adyen Customer Area.  |
 | HMAC key for notifications	 | This is the HMAC key that you generated in your Adyen Customer Area.  |
 | Secure token for cron job	 | A token generated when you installed the plugin. This secures your endpoint. Underneath we show your website URL with the token attached. You need this URL plus token when you set up a cron job for processing notifications. In case you want to regenerate the token, delete the current token from the text box and save the configuration with an empty value. This will generate a new token.  |
-| Process notifications upon receiving them	|This is the HMAC key that you generated in your Adyen Customer Area.  |
-| HMAC key for notifications	 | This is the HMAC key that you generated in your Adyen Customer Area.  |
-| HMAC key for notifications	 | This is the HMAC key that you generated in your Adyen Customer Area.  |
+| Process notifications upon receiving them	|When you enable this feature, the plugin processes queued notifications after receiving them. Alternatively, you can set up a cron job.
+  |
+| API key for Test	 |	The API key from your test Customer Area.|
+| API key for Live	 |The API key from your live Customer Area. |
+| Client key for Test	 |	The client key from your test Customer Area.|
+| Client key for Live	 |The client key from your live Customer Area.|
+| Live endpoint prefix		 |The URL prefix **[random]-[company name]** from your live Customer Area > **Developers > API URLs.** For more information, refer to Checkout endpoints.|
+| Enable stored payment methods	 |Enable if you want shoppers to be able to store and use their payment details during checkout for payment methods that support one click payments.|
+|Apple Pay merchant name| Name of your Adyen merchant account for which the payments will be processed.|
+|Apple Pay merchant identifier	| The **Authorisation MID** value.
+For test, this is in your test Customer Area **> Payment methods > Apple Pay.**
+For production (live), this is in your live Customer Area **> Payment methods > Apple Pay.**|	
+| Google Pay gateway merchant ID| Name of your Adyen merchant account for which the payments will be processed.|
 
