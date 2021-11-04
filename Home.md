@@ -109,6 +109,10 @@ Fill out the following fields:
 | Merchant Account  | Name of your Adyen merchant account for which the payments will be processed.  |
 | Test/Production Mode	 | Select whether you want to use test or production (live) mode.  |
 | Notification Username	 | This can be any username, as long as it matches the username for basic authentication that you entered in your Adyen Customer Area.  |
-| TNotification Password | This can be any password, as long as it matches the password for basic authentication that you entered in your Adyen Customer Area.  |
+| Notification Password | This can be any password, as long as it matches the password for basic authentication that you entered in your Adyen Customer Area.  |
+| HMAC key for notifications	 | This is the HMAC key that you generated in your Adyen Customer Area.  |
+| Secure token for cron job	 | A token generated when you installed the plugin. This secures your endpoint. Underneath we show your website URL with the token attached. You need this URL plus token when you set up a cron job for processing notifications. In case you want to regenerate the token, delete the current token from the text box and save the configuration with an empty value. This will generate a new token.  |
+| Process notifications upon receiving them	|This is the HMAC key that you generated in your Adyen Customer Area.  |
+| HMAC key for notifications	 | This is the HMAC key that you generated in your Adyen Customer Area.  |
 | HMAC key for notifications	 | This is the HMAC key that you generated in your Adyen Customer Area.  |
 
