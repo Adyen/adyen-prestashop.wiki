@@ -5,14 +5,15 @@ Our plugin for PrestaShop allows you to accept credit cards and local payment me
 You can find the Adyen Payment plugin for PrestaShop here or in [PrestaShop Marketplace](https://addons.prestashop.com/en/express-checkout-process/48042-adyen-the-payments-platform-built-for-growth.html)
 
 # Features
-* Credit cards – Accept credit card payments on your website and mobile application, without redirecting to an external website. Sensitive cardholder data is collected securely using our Custom Card Component, which reduces your PCI DSS-compliance requirements.
+* **Credit cards** – Accept credit card payments on your website and mobile application, without redirecting to an external website. Sensitive cardholder data is collected securely using our Custom Card Component, which reduces your PCI DSS-compliance requirements.
 * Dynamic 3D Secure 2 authentication, including AVS checks.
-* Local payment methods – Accept local payment methods including iDEAL, Sofort, Klarna, giropay, Google Pay, and many others.
+* **Local payment methods** – Accept local payment methods including iDEAL, Sofort, Klarna, giropay, Google Pay, and many others.
 * Tokenization – Offer returning shoppers a faster checkout experience by saving their card details.
-* Revenue Protect - Use our risk management system to identify and block fraudsters, while reducing friction for legitimate shoppers. You can either fully automate the risk management process, or add manual review for certain payments.* * 
+* **Revenue Protect** - Use our risk management system to identify and block fraudsters, while reducing friction for legitimate shoppers. You can either fully automate the risk management process, or add manual review for certain payments.* * 
 
 # Supported versions
 `As of 31 December 2021 no bug fixes or new features will be released for PrestaShop 1.6.x.`
+
 `After 31 December 2022, you will not be able to use our plugin with PrestaShop 1.6.x.`
 
 This documentation reflects the latest version of the plugin. You can find the latest version on GitHub. Our plugin supports the following:
@@ -23,3 +24,51 @@ We do not recommend customizing the plugin, because this could make it harder to
 
 * Contact our Support Team to inform us, so that we can offer you better support in the future.
 * Keep track of the custom code added to your integration.
+
+# Before you begin
+Before you begin to integrate, make sure you have followed the Get started with Adyen guide to:
+
+* Get an overview of the steps needed to accept live payments.
+* Create your test account.
+
+# Step 1: Install the plugin
+You have the following options for installing the plugin:
+
+* Download from PrestaShop Marketplace: This is the easiest option, however it's only available if you're in France or Spain.
+* Download from GitHub: The easiest option if you're not in France or Spain.
+* Install with Composer: An advanced option only recommended for developers.
+
+# Step 2: Generate an API key
+For authenticating API requests from PrestaShop, you need to provide an API key.
+
+To generate an API key for your test environment:
+
+1. Log in to your Customer Area.
+2. Go to **Developers** > **API credentials**, and select the credential username for your integration, for example ws@Company.TestCompany.
+3. Under Authentication, select Generate New API Key.
+4. Copy and securely store the API key in your system — you won't be able to restore it later.
+5. If your API key is lost or compromised, you need to generate a new one.
+6. Select **Save** at the bottom of the page.
+
+To get an API key for your live environment, follow the same steps in your live Customer Area.
+
+You will need to add the test and live API keys in the PrestaShop back office as described in Step 5.
+
+# Step 3: Generate a client key
+
+The plugin needs the client key to show the input fields for card details.
+
+The client key is linked to one or more **allowed origins** — the domains from which we expect to get your client-side requests. For example, if you're collecting shopper's payment information at: https://example.org/checkout, you would need to link the domain https://example.org as an allowed origin to your client key.
+
+To generate a client key:
+
+1. Log in to your Customer Area.
+2. Go to **Developers** > **API credentials**, and select the credential username for your integration, for example **ws@Company.TestCompany**.
+3. Add your domains under **Allowed origins**. These are the domains from which you will be sending your client-side requests.
+4. Under **Authentication**, select **Generate New Client Key**.
+5. Select **Save** at the bottom of the page.
+
+You now have a client key for your test environment. To get a client key for your live environment, follow the same steps in your live Customer Area.
+
+You will need to copy the test and live client keys and add them in the PrestaShop back office as described in Step 5.
+
