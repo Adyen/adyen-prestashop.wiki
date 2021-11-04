@@ -72,3 +72,39 @@ You now have a client key for your test environment. To get a client key for you
 
 You will need to copy the test and live client keys and add them in the PrestaShop back office as described in Step 5.
 
+# Step 4: Set up notifications
+
+Adyen uses notification webhooks to let your PrestaShop platform know whether the payment was successful, and to move the order to the next phase or cancel it. In this way, you are always informed of payment status changes, even with payment methods where the shopper completes the payment after they leave your online store.
+
+To set up notifications in your Adyen account:
+
+1. Log in to your Customer Area with your company-level account.
+2. Go to **Developers > Webhooks.**
+3. In the upper-right corner, select the **+ Webhook **button.
+4. Next to **Standard notification**, select **Add**. 
+5. Under **Transport**:
+* At URL enter your website URL followed by module/adyenofficial/Notifications.
+* Select the **Active** check box.
+* Set **Method** to JSON.
+6. Under **Authentication**:
+* Enter your **User Name** and **Password** for basic authentication.
+* Add these authentication credentials in your PrestaShop back office as described in Step 5.
+7. Under **Additional Settings**:
+* Select **Generate new HMAC key.**
+* Securely store the HMAC key in your system.
+* Add the HMAC Key in your PrestaShop back office as described in Step 5.
+8. Select **Save Configuration.**
+Contact our Support Team to enable **OFFER_CLOSED** notifications as part of your standard notifications.
+
+# Step 5: Set up the plugin in PrestaShop back office
+
+In your PrestaShop back office, go to:
+* **Modules and Services** if you are using version 1.6.
+* **Modules > Module Manager** if you are using version.
+In the **Payment** section, find **Adyen** and select **Configure**.
+Fill out the following fields:
+
+| Field  | Description |
+| ------------- | ------------- |
+| Merchant Account  | Name of your Adyen merchant account for which the payments will be processed.  |
+| Test/Production Mode	 | Select whether you want to use test or production (live) mode.  |
