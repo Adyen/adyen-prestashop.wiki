@@ -121,8 +121,6 @@ Fill out the following fields:
 | Live endpoint prefix		 |The URL prefix **[random]-[company name]** from your live Customer Area > **Developers > API URLs.** For more information, refer to Checkout endpoints.|
 | Enable stored payment methods	 |Enable if you want shoppers to be able to store and use their payment details during checkout for payment methods that support one click payments.|
 |Apple Pay merchant name| Name of your Adyen merchant account for which the payments will be processed.|
-|Apple Pay merchant identifier	| The **Authorisation MID** value.
-For test, this is in your test Customer Area **> Payment methods > Apple Pay.**
-For production (live), this is in your live Customer Area **> Payment methods > Apple Pay.**|	
+|Apple Pay merchant identifier	| The **Authorisation MID** value. For test, this is in your test Customer Area **> Payment methods > Apple Pay.**For production (live), this is in your live Customer Area **> Payment methods > Apple Pay.**|	
 | Google Pay gateway merchant ID| Name of your Adyen merchant account for which the payments will be processed.|
 
