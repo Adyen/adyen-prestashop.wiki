@@ -120,6 +120,12 @@ Fill out the following fields:
 | Live endpoint prefix		 |The URL prefix **[random]-[company name]** from your live Customer Area > **Developers > API URLs.** For more information, refer to Checkout endpoints.|
 | Enable stored payment methods	 |Enable if you want shoppers to be able to store and use their payment details during checkout for payment methods that support one click payments.|
 |Apple Pay merchant name| Name of your Adyen merchant account for which the payments will be processed.|
-|Apple Pay merchant identifier	| The **Authorisation MID** value. For test, this is in your test Customer Area **> Payment methods > Apple Pay.**For production (live), this is in your live Customer Area **> Payment methods > Apple Pay.**|	
+|Apple Pay merchant identifier	| The **Authorisation MID** value. For test, this is in your test Customer Area ** > Payment methods > Apple Pay.** For production (live), this is in your live Customer Area **> Payment methods > Apple Pay.** |	
 | Google Pay gateway merchant ID| Name of your Adyen merchant account for which the payments will be processed.|
+|Google Pay merchant identifier	| The **Authorisation MID ** value in your live Customer Area **> Payment methods > Google Pay.** When testing, you can use any value.|
+| Collapsable payment display	| Only available in PrestaShop version 1.6. Enable if you want the payment methods to be rendered in a collapsable section during checkout. |
+| Adyen checkout styling| Enable to include the default Adyen styling in the checkout page. Disable to customize the styling of the checkout page. |
+| Integrator Name| The name of the system integrator, in case you are using one.|
+
+
 
