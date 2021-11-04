@@ -108,3 +108,7 @@ Fill out the following fields:
 | ------------- | ------------- |
 | Merchant Account  | Name of your Adyen merchant account for which the payments will be processed.  |
 | Test/Production Mode	 | Select whether you want to use test or production (live) mode.  |
+| Notification Username	 | This can be any username, as long as it matches the username for basic authentication that you entered in your Adyen Customer Area.  |
+| TNotification Password | This can be any password, as long as it matches the password for basic authentication that you entered in your Adyen Customer Area.  |
+| HMAC key for notifications	 | This is the HMAC key that you generated in your Adyen Customer Area.  |
+
