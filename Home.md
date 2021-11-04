@@ -112,8 +112,7 @@ Fill out the following fields:
 | Notification Password | This can be any password, as long as it matches the password for basic authentication that you entered in your Adyen Customer Area.  |
 | HMAC key for notifications	 | This is the HMAC key that you generated in your Adyen Customer Area.  |
 | Secure token for cron job	 | A token generated when you installed the plugin. This secures your endpoint. Underneath we show your website URL with the token attached. You need this URL plus token when you set up a cron job for processing notifications. In case you want to regenerate the token, delete the current token from the text box and save the configuration with an empty value. This will generate a new token.  |
-| Process notifications upon receiving them	|When you enable this feature, the plugin processes queued notifications after receiving them. Alternatively, you can set up a cron job.
-  |
+| Process notifications upon receiving them	|When you enable this feature, the plugin processes queued notifications after receiving them. Alternatively, you can set up a cron job.|
 | API key for Test	 |	The API key from your test Customer Area.|
 | API key for Live	 |The API key from your live Customer Area. |
 | Client key for Test	 |	The client key from your test Customer Area.|
