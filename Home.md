@@ -16,14 +16,16 @@ You can find the Adyen Payment plugin for PrestaShop here or in [PrestaShop Mark
 
 `After 31 December 2022, you will not be able to use our plugin with PrestaShop 1.6.x.`
 
-This documentation reflects the latest version of the plugin. You can find the latest version on GitHub. Our plugin supports the following:
+This documentation reflects the latest version of the plugin. You can find the latest version on [GitHub](https://github.com/Adyen/adyen-prestashop/releases). Our plugin supports the following:
 
 * PrestaShop version 1.7.0.0 or later.
 * PrestaShop version 1.6.x (deprecated). Please reach out to your sales manager if you are using this version.
-We do not recommend customizing the plugin, because this could make it harder to upgrade and maintain your integration. If you decide to customize, we recommend that you:
 
-* Contact our Support Team to inform us, so that we can offer you better support in the future.
+We cannot offer support if you are not using the default PrestaShop checkout.  We do not recommend customizing the plugin, because this could make it harder to upgrade and maintain your integration. If you decide to customize, we recommend that you:
+
 * Keep track of the custom code added to your integration.
+* Create an issue on [GitHub](https://github.com/Adyen/adyen-prestashop/releases) if you want to request a new feature for the plugin.
+
 
 # Before you begin
 Before you begin to integrate, make sure you have followed the Get started with Adyen guide to:
