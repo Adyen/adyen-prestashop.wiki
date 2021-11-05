@@ -13,5 +13,5 @@ Alternatively, you can download the plugin directly from GitHub.
 
 The plugin is now ready to be configured.
 
-To learn how to install the plugin after you've downloaded it, you can also watch the official [Prestashop video tutorial](https://www.youtube.com/watch?v=nG3VSMQ593s)
+To learn how to install the plugin after you've downloaded it, you can also watch the official [Prestashop video tutorial](https://www.youtube.com/watch?v=nG3VSMQ593s).
 
