@@ -36,7 +36,7 @@ Before you begin to integrate, make sure you have followed the [Get started with
 # Step 1: Install the plugin
 You have the following options for installing the plugin:
 
-* Download from PrestaShop Marketplace: This is the easiest option, however it's only available if you're in France or Spain.
+* [Download from PrestaShop Marketplace](https://github.com/Adyen/adyen-prestashop/wiki/Option-1:-Download-from-PrestaShop-Marketplace): This is the easiest option, however it's only available if you're in France or Spain.
 * Download from GitHub: The easiest option if you're not in France or Spain.
 * Install with Composer: An advanced option only recommended for developers.
 
