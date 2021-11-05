@@ -28,7 +28,7 @@ We cannot offer support if you are not using the default PrestaShop checkout.  W
 
 
 # Before you begin
-Before you begin to integrate, make sure you have followed the Get started with Adyen guide to:
+Before you begin to integrate, make sure you have followed the [Get started with Adyen Guide](https://docs.adyen.com/get-started-with-adyen) to:
 
 * Get an overview of the steps needed to accept live payments.
 * Create your test account.
