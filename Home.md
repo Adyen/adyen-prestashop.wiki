@@ -143,9 +143,9 @@ Fill out the following fields:
 
 # Step 6: Set up payment methods
 
-To enable a payment method, you need to add it in your Adyen Customer Area.
+To enable a payment method, you need to[add it in your Customer Area](https://docs.adyen.com/plugins/supported-payment-methods#add-payment-methods-to-your-account).
 
-On your PrestaShop platform, to correctly render the payment methods on your checkout page, the displayPaymentTop hook must be present. This call is enabled by default and it is initiated from the following template files:
+On your PrestaShop platform, to correctly render the payment methods on your checkout page, the [displayPaymentTop](https://devdocs.prestashop.com/1.7/modules/concepts/hooks/list-of-hooks/#full-list) hook must be present. This call is enabled by default and it is initiated from the following template files:
 
 Version 1.6: `{$HOOK_TOP_PAYMENT} `in themes/default-bootstrap/order-payment-classic.tpl
 Version 1.7: `{hook h='displayPaymentTop'}` in themes/classic/templates/checkout/_partials/steps/payment.tpl
@@ -153,8 +153,8 @@ For most payment methods, this is enough to have them rendered by the plugin.
 
 The following payment methods need some additional configuration:
 
-* Buy Now Pay Later payment methods
-* Apple Pay
+* [Buy Now Pay Later payment methods](https://github.com/Adyen/adyen-prestashop/wiki#set-up-buy-now-pay-later-payment-methods)
+* [Apple Pay] (https://github.com/Adyen/adyen-prestashop/wiki#set-up-apple-pay)
 
 ## Set up Buy Now Pay Later payment methods
 
@@ -162,7 +162,7 @@ Buy now, pay later (open invoice) payment methods like Klarna and Afterpay requi
 To ensure your shoppers understand what data you are collecting:
 
 1. In your PrestaShop back office, go to **International** > **Translations**.
-2. Open the shop forms labels for your language and enter localized address line labels to collect the street name and the house number or name. For example, for English:
+2. Open the shop forms labels](https://github.com/Adyen/adyen-prestashop/wiki#labels) for your language and enter localized address line [labels to collect the street name and the house number or name. For example, for English:
 * First address line with the ID Address: Change the label to **Street**.
 * Second address line with the ID Address Complement: Change the label to **House number or name**.
 3. Select **Save**.
@@ -177,10 +177,10 @@ With the default PrestaShop configuration, to find labels:
 
 ## Set up Apple Pay
 
-To accept Apple Pay payments with Adyen's PrestaShop plugin, you need to:
+To accept [Apple Pay](https://docs.adyen.com/payment-methods/apple-pay) payments with Adyen's PrestaShop plugin, you need to:
 
 1. Follow the instructions to enable Apple Pay with your own certificate.
-2. Fill out the **Apple Pay merchant nam**e and **Apple Pay merchant identifier ** fields in your PrestaShop back office.
+2. Fill out the **Apple Pay merchant name** and **Apple Pay merchant identifier ** fields in your PrestaShop back office.
 
 Apple Pay is only available in the Safari browser.
 
