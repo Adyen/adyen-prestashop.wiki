@@ -38,7 +38,7 @@ You have the following options for installing the plugin:
 
 * [Download from PrestaShop Marketplace](https://github.com/Adyen/adyen-prestashop/wiki/Option-1:-Download-from-PrestaShop-Marketplace): This is the easiest option, however it's only available if you're in France or Spain.
 * [Download from GitHub](https://github.com/Adyen/adyen-prestashop/wiki/Option-2:-Download-from-GitHub): The easiest option if you're not in France or Spain.
-* Install with Composer: An advanced option only recommended for developers.
+* [Install with Composer](https://github.com/Adyen/adyen-prestashop/wiki/Option-3:-Install-with-Composer): An advanced option only recommended for developers.
 
 # Step 2: Generate an API key
 For authenticating API requests from PrestaShop, you need to provide an API key.
