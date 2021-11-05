@@ -5,7 +5,7 @@ Our plugin for PrestaShop allows you to accept credit cards and local payment me
 You can find the Adyen Payment plugin for PrestaShop here or in [PrestaShop Marketplace](https://addons.prestashop.com/en/express-checkout-process/48042-adyen-the-payments-platform-built-for-growth.html)
 
 # Features
-* **Credit cards** – Accept credit card payments on your website and mobile application, without redirecting to an external website. Sensitive cardholder data is collected securely using our Custom Card Component, which reduces your PCI DSS-compliance requirements.
+* **Credit cards** – Accept credit card payments on your website and mobile application, without redirecting to an external website. Sensitive cardholder data is collected securely using our [Custom Card Component](https://docs.adyen.com/payment-methods/cards/custom-card-integration), which reduces your PCI DSS-compliance requirements.
 * Dynamic 3D Secure 2 authentication, including AVS checks.
 * **Local payment methods** – Accept local payment methods including iDEAL, Sofort, Klarna, giropay, Google Pay, and many others.
 * Tokenization – Offer returning shoppers a faster checkout experience by saving their card details.
