@@ -283,7 +283,7 @@ To send an email to the shopper when their order status has changed:
 3. Select the **Send an email to the customer when his/her order status has changed** option.
 A **Template** drop-down menu will appear.
 4. Select the email template to be sent when the order is updated to this status.
-The email template determines which information is included in the email, for example product details, or additional information about the shipping. You can additionally customize the text in each template.
+The email template determines which information is included in the email, for example product details, or additional information about the shipping. You can additionally [customize the text in each template](https://github.com/Adyen/adyen-prestashop/wiki#customize-the-text-in-an-email).
 
 ## Customize the text in an email
 
@@ -309,8 +309,8 @@ If you are already using an Adyen PrestaShop plugin version earlier than 2.1.0 a
 * In the **Upgrade** drop-down menu select **Uninstall** if you are using version 1.7 of PrestaShop.
 2. Manually remove the **/adyen** folder from the **/modules** folder.
 This is necessary because the plugin name has changed from `adyen` to `adyenofficial`.
-3. Install the latest plugin version as described in Step 1: Install the plugin.
-4. Configure the latest plugin version as described in Step 4: Set up the plugin in PrestaShop back office.
+3. Install the latest plugin version as described in [Step 1: Install the plugin](https://github.com/Adyen/adyen-prestashop/wiki#step-1-install-the-plugin).
+4. Configure the latest plugin version as described in [Step 4: Set up the plugin in PrestaShop back office](https://github.com/Adyen/adyen-prestashop/wiki#step-4-set-up-notifications).
 
 
 # Reinstalling the plugin
