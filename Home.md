@@ -233,8 +233,8 @@ To enable standard refunds:
 
 1. Log in to your PrestaShop back office.
 * Go to **Merchandise returns** under the **Orders** menu if you are using version 1.6 of PrestaShop.
-* Go to **Merchandise returns ** under the **Customer service** menu if you are using version 1.7 of PrestaShop.
-2. Activate the **Product returns **option.
+* Go to **Merchandise returns** under the **Customer service** menu if you are using version 1.7 of PrestaShop.
+2. Activate the **Product returns** option.
 3. Select **Save**.
 
 To issue a standard refund:
@@ -242,7 +242,7 @@ To issue a standard refund:
 In the menu, go to **Orders > Orders** to open the **Orders** overview page, and select the order you want to refund.
 In the **Orders** section, select **Standard Refund**.
 Select the check box under the **Refund** column of the products to be refunded.
-Select **Generate a credit slip.**
+Select **Generate a credit slip**.
 (Optional) Select **Repay shipping costs** to also refund the shipping cost.
 Select **Refund products** at the bottom of the page to issue the refund.
 
@@ -265,12 +265,12 @@ After issuing the refund, the order status changes to **Refunded** and a credit 
 # Shopper emails
 When the payment for an order has been completed (the order status is updated to **Payment Accepted**), PrestaShop automatically sends an order confirmation email to the shopper.
 
-The order confirmation email is the only email that is sent by default. You can also configure other status updates to trigger emails, and customize the text in the email.
+The order confirmation email is the only email that is sent by default. You can also [configure other status updates to trigger emails](https://github.com/Adyen/adyen-prestashop/wiki#send-an-email-when-the-order-status-has-changed), and [customize the text in the email](https://github.com/Adyen/adyen-prestashop/wiki#customize-the-text-in-an-email).
 
 ## PrestaShop version 1.6
-On PrestaShop version 1.6, shoppers paying with a redirect payment method (such as iDEAL, or a card payment that was routed to 3D Secure 1) will already get the order confirmation email when being redirected to the payment page. This means that a shopper might get the order conformation email, even though they did not complete the payment.
+On PrestaShop version 1.6, shoppers paying with a redirect payment method (such as iDEAL, or a card payment that was [routed to 3D Secure 1)](https://docs.adyen.com/online-payments/3d-secure/native-3ds2#payments-routed-to-3d-secure-1) will already get the order confirmation email when being redirected to the payment page. This means that a shopper might get the order conformation email, even though they did not complete the payment.
 
-To make sure that the email sent to the shopper is accurate, you can customize the order confirmation email to say that you are waiting for the payment to completed.
+To make sure that the email sent to the shopper is accurate, you can [customize the order confirmation email](https://github.com/Adyen/adyen-prestashop/wiki#customize-the-text-in-an-email) to say that you are waiting for the payment to completed.
 
 ## Send an email when the order status has changed
 
