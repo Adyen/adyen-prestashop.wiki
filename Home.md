@@ -154,7 +154,7 @@ For most payment methods, this is enough to have them rendered by the plugin.
 The following payment methods need some additional configuration:
 
 * [Buy Now Pay Later payment methods](https://github.com/Adyen/adyen-prestashop/wiki#set-up-buy-now-pay-later-payment-methods)
-* [Apple Pay] (https://github.com/Adyen/adyen-prestashop/wiki#set-up-apple-pay)
+* [Apple Pay](https://github.com/Adyen/adyen-prestashop/wiki#set-up-apple-pay)
 
 ## Set up Buy Now Pay Later payment methods
 
