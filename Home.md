@@ -320,7 +320,7 @@ When you reinstall the plugin, the plugin takes care of most of its configuratio
 
 * Order statuses
 
-The plugin keeps the **Waiting for payment ** and **Payment needs attention** order statuses because existing orders might still use them. If you would also like to remove these statuses, first make sure that these are no longer in use.
+The plugin keeps the **Waiting for payment** and **Payment needs attention** order statuses because existing orders might still use them. If you would also like to remove these statuses, first make sure that these are no longer in use.
 
 To check if these statuses are still in use:
 
@@ -337,8 +337,8 @@ The plugin keeps the A**DYEN_OS_WAITING_FOR_PAYMENT** and **ADYEN_OS_PAYMENT_NEE
 # Downloading the logs
 In your PrestaShop back office, go to:
 * **Modules and Services > Adyen Logs** if you are using version 1.6 of PrestaShop.
-* **Modules > Adyen Module > Logs **if you are using version 1.7 of PrestaShop.
-If you also want to include log files that are not related to Adyen, select the **Include all log files ** check box.
+* **Modules > Adyen Module > Logs** if you are using version 1.7 of PrestaShop.
+If you also want to include log files that are not related to Adyen, select the **Include all log files** check box.
 Select **Download**.
 
 
