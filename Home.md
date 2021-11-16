@@ -179,18 +179,18 @@ With the default PrestaShop configuration, to find labels:
 
 To accept [Apple Pay](https://docs.adyen.com/payment-methods/apple-pay) payments with Adyen's PrestaShop plugin, you need to:
 
-1. Follow the instructions to enable Apple Pay with your own certificate.
-2. Fill out the **Apple Pay merchant name** and **Apple Pay merchant identifier ** fields in your PrestaShop back office.
+1. Follow the instructions to [enable Apple Pay with your own certificate](https://docs.adyen.com/payment-methods/apple-pay/enable-apple-pay).
+2. Fill out the **Apple Pay merchant name** and **Apple Pay merchant identifier ** fields in your [PrestaShop back office](https://github.com/Adyen/adyen-prestashop/wiki#step-5-set-up-the-plugin-in-prestashop-back-office).
 
 Apple Pay is only available in the Safari browser.
 
 # Step 7: Set up a cron job
 
-As described previously, you should set up webhook notifications to receive important updates about the payment status. While the plugin offers an option to process the notifications upon receiving them, it may cause your server to try processing them too often and thus use extra resources.
+As described previously, you should [set up webhook notifications](https://github.com/Adyen/adyen-prestashop/wiki#step-4-set-up-notifications) to receive important updates about the payment status. While the plugin offers an option to process the notifications upon receiving them, it may cause your server to try processing them too often and thus use extra resources.
 
 To avoid that, you need to set up a cron job and run it every minute. PrestaShop doesn't provide a cron service so you need to create a job outside of PrestaShop.
 
-1. Use the cron utility on your Linux instance or an external cron job service to create a cron job that runs every minute and calls your website URL. This must be the URL with the secure token attached, as shown under the **Secure token for cron job** field in the admin panel (see set up the plugin in your PrestaShop back end).
+1. Use the cron utility on your Linux instance or an external cron job service to create a cron job that runs every minute and calls your website URL. This must be the URL with the secure token attached, as shown under the **Secure token for cron job** field in the admin panel (see [set up the plugin in your PrestaShop back end](https://github.com/Adyen/adyen-prestashop/wiki#step-5-set-up-the-plugin-in-prestashop-back-office) ).
 
 2. Test whether the cron job works correctly:
 
@@ -210,9 +210,9 @@ After you have installed and configured the plugin, you can validate the setup.
 The validator checks the following:
 
 * The database tables required by the plugin have been created.
-* The configuration values required by the plugin have been added to the ps_configuration database table, and these values are not empty.
-* The order statuses required by the plugin have been added to the ps_order_state database table.
-* All hooks required by the plugin have been successfully registered.
+* The configuration values required by the plugin have been added to the `ps_configuration` database table, and these values are not empty.
+* The order statuses required by the plugin have been added to the `ps_order_state` database table.
+* All [hooks](https://devdocs.prestashop.com/1.7/modules/concepts/hooks/) required by the plugin have been successfully registered.
 
 If everything is set up correctly, you will see a message with a green overlay. If something is incorrect, you will see an error message with a red overlay. Go to **Advanced Parameters > Logs** to view more details if the validation is not successful.
 
@@ -221,9 +221,9 @@ If everything is set up correctly, you will see a message with a green overlay. 
 
 # Step 9: Make test payments
 
-After you've set up the plugin, use our test card numbers to make test payments.
+After you've set up the plugin, use our [test card numbers](https://docs.adyen.com/development-resources/test-cards/test-card-numbers) to make test payments.
 
-After your test payments, look up the payment status in your Customer Area. If a transaction has been refused due to a high risk score, consider making adjustments to your risk profile scoring.
+After your test payments, [look up the payment status](https://docs.adyen.com/account/manage-payments#look-up-payments) in your [Customer Area](https://authn-test.adyen.com/authn/ui/login?request=eyJBdXRoblJlcXVlc3QiOnsiYWN0aXZpdHlHcm91cCI6IkJPX0NBIiwiY3JlZHNSZWFzb24iOlsiTG9nZ2luZyBpbiB0byBhcHBsaWNhdGlvbiBjYSJdLCJmb3JjZU5ld1Nlc3Npb24iOiJmYWxzZSIsImZvcmdvdFBhc3N3b3JkVXJsIjoiaHR0cHM6XC9cL2NhLXRlc3QuYWR5ZW4uY29tXC9jYVwvbG9iYnlcL3Bhc3N3b3JkLXJlc2V0XC9mb3Jnb3QtcGFzc3dvcmQiLCJyZXF1ZXN0VGltZSI6IjIwMjEtMTEtMTZUMTM6NTg6MDErMDE6MDAiLCJyZXF1ZXN0ZWRDcmVkZW50aWFscyI6W3siUmVxdWVzdGVkQ3JlZGVudGlhbCI6eyJhY2NlcHRlZEFjdGl2aXR5IjpbeyJBY2NlcHRlZEFjdGl2aXR5Ijp7ImFjdGl2aXR5R3JvdXAiOiJCT19DQSIsImFjdGl2aXR5VHlwZSI6IklNUExJQ0lUIiwibWlsbGlzZWNvbmRzQWdvIjo5MDAwMDB9fV0sInR5cGUiOiJQQVNTV09SRCJ9fSx7IlJlcXVlc3RlZENyZWRlbnRpYWwiOnsiYWNjZXB0ZWRBY3Rpdml0eSI6W3siQWNjZXB0ZWRBY3Rpdml0eSI6eyJhY3Rpdml0eUdyb3VwIjoiQk9fQ0EiLCJhY3Rpdml0eVR5cGUiOiJHUkFDRV9DT09LSUUiLCJtaWxsaXNlY29uZHNBZ28iOjB9fV0sInR5cGUiOiJUV09fRkFDVE9SIn19XSwicmVxdWVzdGluZ0FwcCI6ImNhIiwicmV0dXJuVXJsIjoiaHR0cHM6XC9cL2NhLXRlc3QuYWR5ZW4uY29tXC9jYVwvY2FcL292ZXJ2aWV3XC9kZWZhdWx0LnNodG1sIiwic2lnbmF0dXJlIjoiVjAwM1NZQnBHVEYraUlKQVE5VnlvR2tcL2krTGdiM3phcWU4UXh5bFBOcndXVHA1VT0ifX0%3D). If a transaction has been refused due to a high risk score, consider making adjustments to your [risk profile scoring](https://docs.adyen.com/risk-management/configure-standard-risk-rules).
 
 # Refund an order
 
