@@ -28,40 +28,41 @@ Check that the payment methods are rendered in the correct order in your checkou
 
 ## Finance
 
-### 
-Receive payouts from Adyen
-Add information about the bank accounts where you want to receive the payouts from Adyen, if you haven't done so as part of your application.
-Review and change how you get paid, if required.
-Use reports for reconciliation
-Set up automatic generation of reports.
-Use the Settlement details report to reconcile your accounts on a transaction level.
-Consider automating your reconciliation process.
-(Optional) Set up a Reserve
-Consider setting up a Reserve: this is used for refunds and other operational expenses in case of insufficient in-process funds.
-Risk and compliance
-Risk webinar
-To learn more about risk management with Adyen, sign up for an upcoming webinar.
+### Receive payouts from Adyen
+* [Add information about the bank accounts](https://docs.adyen.com/account/manage-payout-account-details) where you want to receive the payouts from Adyen, if you haven't done so [as part of your application](https://docs.adyen.com/get-started-with-adyen/application-requirements#bank-statement).
+* [Review and change how you get paid](https://docs.adyen.com/account/getting-paid#change-how-you-get-paid), if required.
+### Use reports for reconciliation
+* Set up [automatic generation of reports](https://docs.adyen.com/reporting/downloading-reports).
+* Use the [Settlement details report](https://docs.adyen.com/reporting/settlement-detail-report) to reconcile your accounts on a transaction level.
+* Consider [automating your reconciliation process](https://docs.adyen.com/reporting/automate-payment-reconciliation).
+### (Optional) Set up a Reserve
+Consider setting up a [Reserve](https://docs.adyen.com/account/balances#reserve): this is used for refunds and other operational expenses in case of insufficient [in-process funds](https://docs.adyen.com/account/balances#balances-overview).
+
+## Risk and compliance
+### Risk webinar
+To learn more about risk management with Adyen, sign up for an [upcoming webinar](https://www.adyen.com/education).
 By default, your Adyen account has a risk profile based on industry standards.
 
-Review and customize your risk profile.
-Set up system messages about Fraudulent Payments (NOF) and Chargebacks (NOC).
-Make sure that you know how risk rules are triggered, for example by making a payment where the billing address is different from the delivery address, or using different email addresses with the same IP address.
-3D Secure
-Note that for Visa and Mastercard, the enrollment for 3D Secure can take up to seven days. This means that you might not be able to offer 3D Secure to your shoppers immediately after your live Customer Area has been activated.
+* Review and [customize](https://docs.adyen.com/risk-management) your risk profile.
+* [Set up system messages](https://docs.adyen.com/account/system-messages) about [Fraudulent Payments (NOF)](https://docs.adyen.com/risk-management/understanding-disputes/dispute-process-and-flow#dispute-process) and [Chargebacks (NOC)](https://docs.adyen.com/risk-management/understanding-disputes/dispute-process-and-flow#dispute-process).
+ * Make sure that you know how risk rules are triggered, for example by making a payment where the billing address is different from the delivery address, or using different email addresses with the same IP address.
+## 3D Secure
+Note that for Visa and Mastercard, the enrollment for [3D Secure](https://docs.adyen.com/online-payments/3d-secure) can take up to seven days. This means that you might not be able to offer [3D Secure](https://docs.adyen.com/online-payments/3d-secure) to your shoppers immediately after your [live Customer Area](https://ca-live.adyen.com/) has been activated.
 
-Configure your own rules for Dynamic 3D Secure, to have more control over which transactions are processed with 3D Secure.
-Compliance
-When using our PrestaShop plugin, you need to assess your PCI DSS compliance according to the Self-Assessment Questionnaire A (SAQ A).
+* Configure your own rules for [Dynamic 3D Secure](https://docs.adyen.com/risk-management/dynamic-3d-secure), to have more control over which transactions are processed with [3D Secure](https://docs.adyen.com/online-payments/3d-secure).
 
-API communication
-Generate an API key in your live Customer Area, and copy it over to the PrestaShop back office.
-Generate a client key in your live Customer Area, and copy it over to the PrestaShop back office.
-Make sure your live API credentials have the following permissions:
-Merchant PAL webservice role
-Merchant Recurring role
-API Clientside Encryption Payments role
-Checkout webservice role
-Checkout encrypted cardholder data
+### Compliance
+When using our PrestaShop plugin, you need to assess your PCI DSS compliance according to the [Self-Assessment Questionnaire A (SAQ A)](https://docs.adyen.com/development-resources/pci-dss-compliance-guide?tab=client_side_encryption_3).
+
+## API communication
+* Generate an API key in your live Customer Area, and copy it over to the PrestaShop back office.
+* Generate a client key in your live Customer Area, and copy it over to the PrestaShop back office.
+* Make sure your live API credentials have the following permissions:
+   * Merchant PAL webservice role
+   * Merchant Recurring role
+   * API Clientside Encryption Payments role
+   * Checkout webservice role
+   * Checkout encrypted cardholder data
 Notification webhooks
 Set up notifications in your live Customer Area, and in the PrestaShop back office
 Check that you're receiving all notification types needed for your integration.
