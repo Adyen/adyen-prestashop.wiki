@@ -55,35 +55,39 @@ Note that for Visa and Mastercard, the enrollment for [3D Secure](https://docs.a
 When using our PrestaShop plugin, you need to assess your PCI DSS compliance according to the [Self-Assessment Questionnaire A (SAQ A)](https://docs.adyen.com/development-resources/pci-dss-compliance-guide?tab=client_side_encryption_3).
 
 ## API communication
-* Generate an API key in your live Customer Area, and copy it over to the PrestaShop back office.
-* Generate a client key in your live Customer Area, and copy it over to the PrestaShop back office.
-* Make sure your live API credentials have the following permissions:
+* [Generate an API key](https://docs.adyen.com/plugins/prestashop#generate-an-api-key) in your [live Customer Area](https://ca-live.adyen.com/), and [copy it over to the PrestaShop back office](https://docs.adyen.com/plugins/prestashop#set-up-prestashop).
+* [Generate a client key](https://docs.adyen.com/plugins/prestashop#generate-a-client-key) in your [live Customer Area](https://ca-live.adyen.com/), and [copy it over to the PrestaShop back office](https://docs.adyen.com/plugins/prestashop#set-up-prestashop).
+* Make sure your live API credentials have the following [permissions](https://docs.adyen.com/development-resources/api-credentials#api-permissions):
    * Merchant PAL webservice role
    * Merchant Recurring role
    * API Clientside Encryption Payments role
    * Checkout webservice role
    * Checkout encrypted cardholder data
-Notification webhooks
-Set up notifications in your live Customer Area, and in the PrestaShop back office
-Check that you're receiving all notification types needed for your integration.
-To prevent notifications being queued, make sure that you accept all notifications.
-The plugin has a cron job that handles the notifications. To test that this is working correctly:
-In your Customer Area, go to Developers > Webhooks.
-Next to Standard Notification, select the edit webhook icon .
-Under Test Notifications, toggle which notifications you want to test.
-Select Test Configuration.
-If the notification is working correctly, you will see an Output: [accepted] and ResponseCode: 200.
-End-to-end testing
-To make sure your integration can handle the entire payment lifecycle with real payment details, you need to test possible scenarios with real payment details.
 
-Payments with real details incur fees. To have enough funds available for refunds, consider setting up a Reserve.
+
+## Notification webhooks
+* [Set up notifications](https://github.com/Adyen/adyen-prestashop/wiki#step-4-set-up-notifications) in your [live Customer Area](https://ca-live.adyen.com/), and in the PrestaShop back office
+* Check that you're receiving all [notification types](https://docs.adyen.com/development-resources/webhooks/understand-notifications#event-codes) needed for your integration.
+* To [prevent notifications being queued](https://docs.adyen.com/development-resources/webhooks/best-practices#queued-notifications), make sure that you [accept all notifications}(https://docs.adyen.com/development-resources/webhooks#accept-notifications).
+* The plugin has a cron job that handles the notifications. To test that this is working correctly:
+   1. In your [Customer Area](https://ca-live.adyen.com/), go to **Developers > Webhooks.**
+   2. Next to **Standard Notification** , select the edit webhook icon .
+   3. Under **Test Notifications** , toggle which notifications you want to test.
+   4. Select **Test Configuration** .
+   5. If the notification is working correctly, you will see an **Output** : [accepted] and **ResponseCode:** `200`.
+
+## End-to-end testing
+To make sure your integration can handle the entire [payment lifecycle](https://docs.adyen.com/account/payments-lifecycle) with real payment details, you need to test possible scenarios with real payment details.
+
+`Payments with real details incur fees. To have enough funds available for refunds, consider setting up a [Reserve](https://docs.adyen.com/plugins/prestashop/go-live-checklist#reserve) .`
 For each payment method that you offer, make a successful payment using real details.
-Make a payment with resultCode: Refused, for example by entering incorrect card details.
-Make a payment with refusalReason: FRAUD, by triggering multiple risk checks to achieve a risk score above 100.
-Make a refund, including a partial refund.
-3D Secure
-Make a successful payment with 3D Secure authentication.
-Make a 3D Secure payment where the shopper fails to complete the challenge.
-Make sure that 3D Secure is triggered correctly according to your Dynamic 3D Secure settings and your risk profile.
-Next steps
+Make a payment with resultCode: **Refused** , for example by entering incorrect card details.
+Make a payment with refusalReason: **FRAUD** , by triggering multiple risk checks to achieve a risk score above **100** .
+Make a [refund](https://docs.adyen.com/plugins/prestashop#refund-an-order) , including a partial refund.
+## 3D Secure
+* Make a successful payment with 3D Secure authentication.
+* Make a 3D Secure payment where the shopper fails to complete the challenge.
+* Make sure that [3D Secure](3D Secure) is triggered correctly according to your [Dynamic 3D Secure](https://docs.adyen.com/risk-management/dynamic-3d-secure) settings and your [risk profile](https://docs.adyen.com/risk-management/create-and-use-risk-profiles).
+
+## Next steps
 Once you've completed the above checklist, you're ready to accept live payments!
