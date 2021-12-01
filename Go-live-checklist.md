@@ -1,0 +1,85 @@
+The setup from your test environment is not copied over to your live environment, so you need to configure live settings for:
+
+* Account
+* Finance
+* Risk and compliance
+* API communication
+* Notification webhooks
+
+After you have configured your [live Customer Area](https://ca-live.adyen.com/) and the PrestaShop back office, test your integration by making real payments.
+
+## Account
+### Set up your live account structure
+* [Create additional merchant accounts](https://docs.adyen.com/account/manage-account-structure#request-merchant-account) if needed for your business.
+### Give team members access to the live environment
+* [Create a separate user](https://docs.adyen.com/account/users#create) for each team member who needs to access your [live Customer Area](https://ca-live.adyen.com/).
+* Give each user the [roles](https://docs.adyen.com/account/user-roles) and account access required to perform their tasks.
+* Set up [system messages](https://docs.adyen.com/account/system-messages) to be notified of important events such as chargebacks.
+* Consider setting up [two-factor authentication](https://docs.adyen.com/account/two-factor-authentication) for increased security.
+
+### Set up payment methods
+
+The plugin renders the payment methods based on what is enabled in your [Customer Area](https://ca-live.adyen.com/).
+
+* [Add all the payment methods](https://docs.adyen.com/payment-methods#add-payment-methods-to-your-account) that you want to offer to your shoppers.
+* If using Google Pay, make sure you've [configured Google Pay in your PrestaShop back office](https://github.com/Adyen/adyen-prestashop/wiki#step-6-set-up-payment-methods).
+Check that the payment methods are rendered in the correct order in your checkout. You can change the order of local payment methods in your **[Customer Area](https://ca-live.adyen.com/) > Account > Checkout settings** .
+Make sure that payments appear correctly on the shopper's bank statement. To make any adjustments to the shopper statement, contact our Support Team.
+Finance
+Receive payouts from Adyen
+Add information about the bank accounts where you want to receive the payouts from Adyen, if you haven't done so as part of your application.
+Review and change how you get paid, if required.
+Use reports for reconciliation
+Set up automatic generation of reports.
+Use the Settlement details report to reconcile your accounts on a transaction level.
+Consider automating your reconciliation process.
+(Optional) Set up a Reserve
+Consider setting up a Reserve: this is used for refunds and other operational expenses in case of insufficient in-process funds.
+Risk and compliance
+Risk webinar
+To learn more about risk management with Adyen, sign up for an upcoming webinar.
+By default, your Adyen account has a risk profile based on industry standards.
+
+Review and customize your risk profile.
+Set up system messages about Fraudulent Payments (NOF) and Chargebacks (NOC).
+Make sure that you know how risk rules are triggered, for example by making a payment where the billing address is different from the delivery address, or using different email addresses with the same IP address.
+3D Secure
+Note that for Visa and Mastercard, the enrollment for 3D Secure can take up to seven days. This means that you might not be able to offer 3D Secure to your shoppers immediately after your live Customer Area has been activated.
+
+Configure your own rules for Dynamic 3D Secure, to have more control over which transactions are processed with 3D Secure.
+Compliance
+When using our PrestaShop plugin, you need to assess your PCI DSS compliance according to the Self-Assessment Questionnaire A (SAQ A).
+
+API communication
+Generate an API key in your live Customer Area, and copy it over to the PrestaShop back office.
+Generate a client key in your live Customer Area, and copy it over to the PrestaShop back office.
+Make sure your live API credentials have the following permissions:
+Merchant PAL webservice role
+Merchant Recurring role
+API Clientside Encryption Payments role
+Checkout webservice role
+Checkout encrypted cardholder data
+Notification webhooks
+Set up notifications in your live Customer Area, and in the PrestaShop back office
+Check that you're receiving all notification types needed for your integration.
+To prevent notifications being queued, make sure that you accept all notifications.
+The plugin has a cron job that handles the notifications. To test that this is working correctly:
+In your Customer Area, go to Developers > Webhooks.
+Next to Standard Notification, select the edit webhook icon .
+Under Test Notifications, toggle which notifications you want to test.
+Select Test Configuration.
+If the notification is working correctly, you will see an Output: [accepted] and ResponseCode: 200.
+End-to-end testing
+To make sure your integration can handle the entire payment lifecycle with real payment details, you need to test possible scenarios with real payment details.
+
+Payments with real details incur fees. To have enough funds available for refunds, consider setting up a Reserve.
+For each payment method that you offer, make a successful payment using real details.
+Make a payment with resultCode: Refused, for example by entering incorrect card details.
+Make a payment with refusalReason: FRAUD, by triggering multiple risk checks to achieve a risk score above 100.
+Make a refund, including a partial refund.
+3D Secure
+Make a successful payment with 3D Secure authentication.
+Make a 3D Secure payment where the shopper fails to complete the challenge.
+Make sure that 3D Secure is triggered correctly according to your Dynamic 3D Secure settings and your risk profile.
+Next steps
+Once you've completed the above checklist, you're ready to accept live payments!
