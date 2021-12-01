@@ -24,8 +24,11 @@ The plugin renders the payment methods based on what is enabled in your [Custome
 * [Add all the payment methods](https://docs.adyen.com/payment-methods#add-payment-methods-to-your-account) that you want to offer to your shoppers.
 * If using Google Pay, make sure you've [configured Google Pay in your PrestaShop back office](https://github.com/Adyen/adyen-prestashop/wiki#step-6-set-up-payment-methods).
 Check that the payment methods are rendered in the correct order in your checkout. You can change the order of local payment methods in your **[Customer Area](https://ca-live.adyen.com/) > Account > Checkout settings** .
-Make sure that payments appear correctly on the shopper's bank statement. To make any adjustments to the shopper statement, contact our Support Team.
-Finance
+8 Make sure that payments appear correctly on the shopper's bank statement. To make any adjustments to the shopper statement, contact our [Support Team](https://www.adyen.help/hc/en-us/requests/new?ticket_form_id=360000705420).
+
+## Finance
+
+### 
 Receive payouts from Adyen
 Add information about the bank accounts where you want to receive the payouts from Adyen, if you haven't done so as part of your application.
 Review and change how you get paid, if required.
