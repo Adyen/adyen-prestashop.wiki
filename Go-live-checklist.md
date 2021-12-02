@@ -91,6 +91,6 @@ Make a [refund](https://docs.adyen.com/plugins/prestashop#refund-an-order) , inc
 
 ## Next steps
 Once you've completed the above checklist, you're ready to accept live payments!
-| **Keep your plugin up to date **  | **Manage your live account** |
+| **Keep your plugin up to date**  | **Manage your live account** |
 | ------------- | ------------- |
 | [Subscribe to our releases on GitHub](https://github.com/Adyen/adyen-prestashop/releases) | [Learn how to manage your Adyen account after your integration is live.](https://docs.adyen.com/account)  |
