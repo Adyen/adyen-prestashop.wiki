@@ -31,72 +31,84 @@ Information about the plugin activity is logged in the following files:
 | var/logs/adyen/debug.log | Provides entries of information that demonstrate how a particular package is working and whether some errors regarding the hooks and methods used are being thrown.|
 
 ## Step 4: Check common errors
-Use the PrestaShop to troubleshoot common errors including:
+Use the [PrestaShop logs](https://github.com/Adyen/adyen-prestashop/wiki/Troubleshooting#step-3-check-prestashop-logs) to troubleshoot common errors including:
 
-Order status not updating
-Errors when placing orders
-Payment methods not showing up
-Order status is not updated
+* Order status not updating
+* Errors when placing orders
+* Payment methods not showing up
+
+## Order status is not updated
 If the order status in PrestaShop is not being updated, this is usually because one of the following reasons:
 
-Your webhook is not configured correctly in your Customer Area
-The PrestaShop platform is not receiving, accepting, or storing the notifications in the database.
-PrestaShop is not processing the notifications, or is not updating the order status.
-To debug, use the Adyen Customer Area, or the notification logs.
+* Your webhook is not configured correctly in your [Customer Area]( https://docs.adyen.com/plugins/prestashop#set-up-notifications)
+* The PrestaShop platform is not receiving, accepting, or storing the notifications in the database.
+* PrestaShop is not processing the notifications, or is not updating the order status.
 
-Adyen Customer Area
+To debug, use the [Adyen Customer Area](https://docs.adyen.com/plugins/prestashop/troubleshooting#adyen-customer-area), or the [notification logs](https://github.com/Adyen/adyen-prestashop/wiki/Troubleshooting#step-3-check-prestashop-logs).
+
+#### Adyen Customer Area
 In the Adyen Customer Area, you can verify if there are any issues with the endpoint:
 
-Log in to your Adyen Customer Area
-Go to Developers > Webhooks and select the edit webhook icon .
-Under Test Notifications, select Test Configuration.
+1. Log in to your [Adyen Customer Area](https://ca-test.adyen.com/)
+2. Go to **Developers > Webhooks** and select the edit webhook icon .
+3. Under **Test Notifications** , select **Test Configuration** .
+
 If you receive an error, some of the possible reasons are:
 
-The notification username and password within the required settings do not match the authentication credentials within Adyen. Mixing the live and test credentials usually causes this.
-IP address validation or server issues (often results to a 302 or 401 error).
-Notification logs
+* The notification username and password within the [required settings](https://github.com/Adyen/adyen-prestashop/wiki#step-6-set-up-payment-methods) do not match the authentication credentials within Adyen. Mixing the live and test credentials usually causes this.
+* IP address validation or server issues (often results to a 302 or 401 error).
+
+
+#### Notification logs
+
 In the logs, you can check if PrestaShop is receiving notifications and if the cron job is running.
 
-To check if you are receiving notifications, look into the var/logs/adyen/notification.log.
-Notifications overview
+To check if you are receiving notifications, look into the `var/logs/adyen/notification.log.`
+
+#### Notifications overview
 In your PrestaShop admin panel, you can check if the notifications are queued.
 
-Go to System > Adyen > Notifications overview.
-If the notifications are queued and the Processing and Done columns are set to No, contact your technical team to restart the cron job.
-To pick up the queued notifications again, your technical team can also update the adyen_notification table to set the Processing and Done columns from 1 to 0. For notifications older than 5 days, you also need to update the creation date to less than 5 days.
-Errors when placing orders
+1. Go to **System > Adyen > Notifications overview.**
+2. If the notifications are queued and the **Processing** and **Done** columns are set to No, contact your technical team to restart the cron job.
+3. To pick up the queued notifications again, your technical team can also update the `adyen_notification` table to set the **Processing** and **Done** columns from 1 to 0. For notifications older than 5 days, you also need to update the creation date to less than 5 days.
+
+### Errors when placing orders
+
 A common error thrown when placing an order is:
 
-"Error with payment method, please select a different payment method"
+`"Error with payment method, please select a different payment method"`
 
-This error can be thrown for several reasons. For more information on what caused the error, check the var/logs/adyen/info.log for the /payments API response JSON.
+This error can be thrown for several reasons. For more information on what caused the error, check the `var/logs/adyen/info.log` for the `/payments` API response JSON.
 
 Some common error scenarios are described below:
 
-{
-  "status":500,
-  "errorCode":"905",
-  "message":"Payment details are not supported",
-  "errorType":"configuration"
-}
-If you find the above error, make sure that the payment method is set up correctly. If the issue persists, contact our Support Team.
+`{`
+  `"status":500,`
+  `"errorCode":"905",`
+  `"message":"Payment details are not supported",`
+  `"errorType":"configuration"`
+`}`
 
-Payment methods not showing up
+If you find the above error, make sure that the [payment method is set up](https://github.com/Adyen/adyen-prestashop/wiki#step-6-set-up-payment-methods) correctly. If the issue persists, contact our [Support Team](https://www.adyen.help/hc/en-us/requests/new?ticket_form_id=360000705420).
+
+### Payment methods not showing up
 If a payment method is not showing up in your checkout, check the following:
 
-Does this payment method require any additional set up?
-Does the /paymentMethods API request include the correct country and currency combination for the payment method? Use the var/logs/adyen/info.log file to look this up.
-Is the payment method included in the /paymentMethods API response? Use the var/logs/adyen/info.log file to look this up.
-Is the displayPaymentTop hook present? This call is enabled by default and is initiated from the themes/classic/templates/checkout/_partials/steps/payment.tpl template file.
-Step 5: Check for customizations
+* Does this payment method require any [additional set up](https://github.com/Adyen/adyen-prestashop/wiki#step-6-set-up-payment-methods) ?
+* Does the /paymentMethods API request include the correct country and currency combination for the payment method? Use the `var/logs/adyen/info.log` file to look this up.
+* Is the payment method included in the `/paymentMethods` API response? Use the `var/logs/adyen/info.log` file to look this up.
+* Is the `displayPaymentTop` [hook](https://github.com/Adyen/adyen-prestashop/wiki#step-6-set-up-payment-methods) present? This call is enabled by default and is initiated from the `themes/classic/templates/checkout/_partials/steps/payment.tpl` template file.
+
+## Step 5: Check for customizations
+
 If you applied any customizations to the plugin, the error might be related to the customization. To make sure that your error is not a customization issue, check if it persists on a default version of the plugin. If you cannot reproduce the issue on a default version, it is most likely a customization issue.
 
-Step 6: Check our release notes
-Check if your current error is a known issue in the plugin, and resolved in a later version. You can find the known issues and fixes either in our technical release notes on GitHub, or in our commercial release notes.
+##Step 6: Check our release notes
+Check if your current error is a known issue in the plugin, and resolved in a later version. You can find the known issues and fixes either in [our technical release notes on GitHub](https://github.com/Adyen/adyen-prestashop/releases).
 
 To find out which version of the plugin you are using:
 
-Log in to your Adyen Customer Area.
+1. Log in to your [Adyen Customer Area](https://ca-test.adyen.com/).
 Go to Transactions > Payments, and select the PSP reference of any payment.
 This opens the Payment Details page.
 Go to the Application Info section.
