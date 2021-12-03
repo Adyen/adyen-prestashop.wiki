@@ -103,23 +103,24 @@ If a payment method is not showing up in your checkout, check the following:
 
 If you applied any customizations to the plugin, the error might be related to the customization. To make sure that your error is not a customization issue, check if it persists on a default version of the plugin. If you cannot reproduce the issue on a default version, it is most likely a customization issue.
 
-##Step 6: Check our release notes
+## Step 6: Check our release notes
 Check if your current error is a known issue in the plugin, and resolved in a later version. You can find the known issues and fixes either in [our technical release notes on GitHub](https://github.com/Adyen/adyen-prestashop/releases).
 
 To find out which version of the plugin you are using:
 
 1. Log in to your [Adyen Customer Area](https://ca-test.adyen.com/).
-Go to Transactions > Payments, and select the PSP reference of any payment.
-This opens the Payment Details page.
-Go to the Application Info section.
-The plugin version is shown under Payment Device Version.
-Alternatively, you can look into the var/logs/adyen/info.log to see the merchantApplication.version sent in every API request.
+2. Go to **Transactions > Payments** , and select the PSP reference of any payment.
+3. This opens the **Payment Details** page.
+Go to the **Application Info** section.
+The plugin version is shown under **Payment Device Version** .
+Alternatively, you can look into the `var/logs/adyen/info.log` to see the `merchantApplication.version` sent in every API request.
 
-Step 7: Check open issues in GitHub
-Go to the open issues in our GitHub, and see if there is an open issue related to your error. If that’s the case, you can leave a comment there to have direct contact with our dev teams.
+## Step 7: Check open issues in GitHub
+Go to the [open issues in our GitHub](https://github.com/Adyen/adyen-prestashop/issues), and see if there is an open issue related to your error. If that’s the case, you can leave a comment there to have direct contact with our dev teams.
 
-Step 8: Contact us
+## Step 8: Contact us
+
 If the problem still persists after you've followed the above steps, you can either:
 
-Create a GitHub issue if you found a bug.
-Contact our Support Team, providing your plugin version and other relevant information, for example screenshots or logs.
+* [Create a GitHub issue](https://github.com/Adyen/adyen-prestashop/issues/new/choose) if you found a bug.
+* Contact our [Support Team](https://www.adyen.help/hc/en-us/requests/new?ticket_form_id=360000705420), providing your plugin version and other relevant information, for example screenshots or logs.
