@@ -19,7 +19,7 @@ To generate an API key for your test environment:
 
 To get an API key for your live environment, follow the same steps in your [live Customer Area](https://authn-live.adyen.com/authn/ui/login?request=eyJBdXRoblJlcXVlc3QiOnsiYWN0aXZpdHlHcm91cCI6IkJPX0NBIiwiY3JlZHNSZWFzb24iOlsiTG9nZ2luZyBpbiB0byBhcHBsaWNhdGlvbiBjYSJdLCJmb3JjZU5ld1Nlc3Npb24iOiJmYWxzZSIsImZvcmdvdFBhc3N3b3JkVXJsIjoiaHR0cHM6XC9cL2NhLWxpdmUuYWR5ZW4uY29tXC9jYVwvbG9iYnlcL3Bhc3N3b3JkLXJlc2V0XC9mb3Jnb3QtcGFzc3dvcmQiLCJyZXF1ZXN0VGltZSI6IjIwMjEtMTEtMDVUMTU6MzM6NDUrMDE6MDAiLCJyZXF1ZXN0ZWRDcmVkZW50aWFscyI6W3siUmVxdWVzdGVkQ3JlZGVudGlhbCI6eyJhY2NlcHRlZEFjdGl2aXR5IjpbeyJBY2NlcHRlZEFjdGl2aXR5Ijp7ImFjdGl2aXR5R3JvdXAiOiJCT19DQSIsImFjdGl2aXR5VHlwZSI6IklNUExJQ0lUIiwibWlsbGlzZWNvbmRzQWdvIjo5MDAwMDB9fV0sInR5cGUiOiJQQVNTV09SRCJ9fSx7IlJlcXVlc3RlZENyZWRlbnRpYWwiOnsiYWNjZXB0ZWRBY3Rpdml0eSI6W3siQWNjZXB0ZWRBY3Rpdml0eSI6eyJhY3Rpdml0eUdyb3VwIjoiQk9fQ0EiLCJhY3Rpdml0eVR5cGUiOiJHUkFDRV9DT09LSUUiLCJtaWxsaXNlY29uZHNBZ28iOjB9fV0sInR5cGUiOiJUV09fRkFDVE9SIn19XSwicmVxdWVzdGluZ0FwcCI6ImNhIiwicmV0dXJuVXJsIjoiaHR0cHM6XC9cL2NhLWxpdmUuYWR5ZW4uY29tXC9jYVwvY2FcL292ZXJ2aWV3XC9kZWZhdWx0LnNodG1sIiwic2lnbmF0dXJlIjoiVjAwMlNnVng4dnNyanFFQTBTbGZkcXV5MmlMOXRneXhFcVEyYU9qcHY2bmFcL2VKWT0ifX0%3D).
 
-You will need to add the test and live API keys in the PrestaShop back office as described in [Step 5](https://github.com/Adyen/adyen-prestashop/wiki#step-5-set-up-the-plugin-in-prestashop-back-office).
+You will need to add the test and live API keys in the PrestaShop back office as described in [Step 5](https://github.com/Adyen/adyen-prestashop/wiki/Installation-and-Setup#step-5-set-up-the-plugin-in-prestashop-back-office).
 
 # Step 3: Generate a client key
 
@@ -37,7 +37,7 @@ To generate a client key:
 
 You now have a client key for your test environment. To get a client key for your live environment, follow the same steps in your [live Customer Area](https://authn-live.adyen.com/authn/ui/login?request=eyJBdXRoblJlcXVlc3QiOnsiYWN0aXZpdHlHcm91cCI6IkJPX0NBIiwiY3JlZHNSZWFzb24iOlsiTG9nZ2luZyBpbiB0byBhcHBsaWNhdGlvbiBjYSJdLCJmb3JjZU5ld1Nlc3Npb24iOiJmYWxzZSIsImZvcmdvdFBhc3N3b3JkVXJsIjoiaHR0cHM6XC9cL2NhLWxpdmUuYWR5ZW4uY29tXC9jYVwvbG9iYnlcL3Bhc3N3b3JkLXJlc2V0XC9mb3Jnb3QtcGFzc3dvcmQiLCJyZXF1ZXN0VGltZSI6IjIwMjEtMTEtMDVUMTU6MzM6NDUrMDE6MDAiLCJyZXF1ZXN0ZWRDcmVkZW50aWFscyI6W3siUmVxdWVzdGVkQ3JlZGVudGlhbCI6eyJhY2NlcHRlZEFjdGl2aXR5IjpbeyJBY2NlcHRlZEFjdGl2aXR5Ijp7ImFjdGl2aXR5R3JvdXAiOiJCT19DQSIsImFjdGl2aXR5VHlwZSI6IklNUExJQ0lUIiwibWlsbGlzZWNvbmRzQWdvIjo5MDAwMDB9fV0sInR5cGUiOiJQQVNTV09SRCJ9fSx7IlJlcXVlc3RlZENyZWRlbnRpYWwiOnsiYWNjZXB0ZWRBY3Rpdml0eSI6W3siQWNjZXB0ZWRBY3Rpdml0eSI6eyJhY3Rpdml0eUdyb3VwIjoiQk9fQ0EiLCJhY3Rpdml0eVR5cGUiOiJHUkFDRV9DT09LSUUiLCJtaWxsaXNlY29uZHNBZ28iOjB9fV0sInR5cGUiOiJUV09fRkFDVE9SIn19XSwicmVxdWVzdGluZ0FwcCI6ImNhIiwicmV0dXJuVXJsIjoiaHR0cHM6XC9cL2NhLWxpdmUuYWR5ZW4uY29tXC9jYVwvY2FcL292ZXJ2aWV3XC9kZWZhdWx0LnNodG1sIiwic2lnbmF0dXJlIjoiVjAwMlNnVng4dnNyanFFQTBTbGZkcXV5MmlMOXRneXhFcVEyYU9qcHY2bmFcL2VKWT0ifX0%3D).
 
-You will need to copy the test and live client keys and add them in the PrestaShop back office as described in [Step 5](https://github.com/Adyen/adyen-prestashop/wiki#step-5-set-up-the-plugin-in-prestashop-back-office).
+You will need to copy the test and live client keys and add them in the PrestaShop back office as described in [Step 5](https://github.com/Adyen/adyen-prestashop/wiki/Installation-and-Setup#step-5-set-up-the-plugin-in-prestashop-back-office).
 
 # Step 4: Set up notifications
 
@@ -55,11 +55,11 @@ To set up notifications in your Adyen account:
 * Set **Method** to JSON.
 6. Under **Authentication**:
 * Enter your **User Name** and **Password** for basic authentication.
-* Add these authentication credentials in your PrestaShop back office as described in [Step 5](https://github.com/Adyen/adyen-prestashop/wiki#step-5-set-up-the-plugin-in-prestashop-back-office).
+* Add these authentication credentials in your PrestaShop back office as described in [Step 5](https://github.com/Adyen/adyen-prestashop/wiki/Installation-and-Setup#step-5-set-up-the-plugin-in-prestashop-back-office).
 7. Under **Additional Settings**:
 * Select **Generate new HMAC key.**
 * Securely store the HMAC key in your system.
-* Add the HMAC Key in your PrestaShop back office as described in [Step 5](https://github.com/Adyen/adyen-prestashop/wiki#step-5-set-up-the-plugin-in-prestashop-back-office)..
+* Add the HMAC Key in your PrestaShop back office as described in [Step 5](https://github.com/Adyen/adyen-prestashop/wiki/Installation-and-Setup#step-5-set-up-the-plugin-in-prestashop-back-office).
 8. Select **Save Configuration.**
 Contact our [Support Team](https://www.adyen.help/hc/en-us/requests/new?ticket_form_id=360000705420) to enable **OFFER_CLOSED** notifications as part of your [standard notifications](https://docs.adyen.com/development-resources/webhooks/understand-notifications#additional-configuration).
 
@@ -75,11 +75,11 @@ Fill out the following fields:
 | ------------- | ------------- |
 | Merchant Account  | Name of your Adyen merchant account for which the payments will be processed.  |
 | Test/Production Mode	 | Select whether you want to use test or production (live) mode.  |
-| Notification Username	 | This can be any username, as long as it matches the username for basic authentication that you [entered in your Adyen Customer Area](https://github.com/Adyen/adyen-prestashop/wiki#step-4-set-up-notifications)  |
-| Notification Password | This can be any password, as long as it matches the password for basic authentication that you [entered in your Adyen Customer Area](https://github.com/Adyen/adyen-prestashop/wiki#step-4-set-up-notifications).  |
-| HMAC key for notifications	 | This is the HMAC key that you [generated in your Adyen Customer Area](https://github.com/Adyen/adyen-prestashop/wiki#step-4-set-up-notifications)  |
-| Secure token for cron job	 | A token generated when you installed the plugin. This secures your endpoint. Underneath we show your website URL with the token attached. You need this URL plus token when you [set up a cron job](https://github.com/Adyen/adyen-prestashop/wiki#step-7-set-up-a-cron-job) for processing notifications. In case you want to regenerate the token, delete the current token from the text box and save the configuration with an empty value. This will generate a new token.  |
-| Process notifications upon receiving them	|When you enable this feature, the plugin processes queued notifications after receiving them. Alternatively, you can [set up a cron job](https://github.com/Adyen/adyen-prestashop/wiki#step-7-set-up-a-cron-job).|
+| Notification Username	 | This can be any username, as long as it matches the username for basic authentication that you [entered in your Adyen Customer Area](https://github.com/Adyen/adyen-prestashop/wiki/Installation-and-Setup#step-4-set-up-notifications)  |
+| Notification Password | This can be any password, as long as it matches the password for basic authentication that you [entered in your Adyen Customer Area](https://github.com/Adyen/adyen-prestashop/wiki/Installation-and-Setup#step-4-set-up-notifications).  |
+| HMAC key for notifications	 | This is the HMAC key that you [generated in your Adyen Customer Area](https://github.com/Adyen/adyen-prestashop/wiki/Installation-and-Setup#step-4-set-up-notifications)  |
+| Secure token for cron job	 | A token generated when you installed the plugin. This secures your endpoint. Underneath we show your website URL with the token attached. You need this URL plus token when you [set up a cron job](https://github.com/Adyen/adyen-prestashop/wiki/Installation-and-Setup#step-7-set-up-a-cron-job) for processing notifications. In case you want to regenerate the token, delete the current token from the text box and save the configuration with an empty value. This will generate a new token.  |
+| Process notifications upon receiving them	|When you enable this feature, the plugin processes queued notifications after receiving them. Alternatively, you can [set up a cron job](https://github.com/Adyen/adyen-prestashop/wiki/Installation-and-Setup#step-7-set-up-a-cron-job).|
 | API key for Test	 |	The API key from your [test Customer Area](https://authn-test.adyen.com/authn/ui/login?request=eyJBdXRoblJlcXVlc3QiOnsiYWN0aXZpdHlHcm91cCI6IkJPX0NBIiwiY3JlZHNSZWFzb24iOlsiTG9nZ2luZyBpbiB0byBhcHBsaWNhdGlvbiBjYSJdLCJmb3JjZU5ld1Nlc3Npb24iOiJmYWxzZSIsImZvcmdvdFBhc3N3b3JkVXJsIjoiaHR0cHM6XC9cL2NhLXRlc3QuYWR5ZW4uY29tXC9jYVwvbG9iYnlcL3Bhc3N3b3JkLXJlc2V0XC9mb3Jnb3QtcGFzc3dvcmQiLCJyZXF1ZXN0VGltZSI6IjIwMjEtMTEtMDVUMTY6MDE6MTcrMDE6MDAiLCJyZXF1ZXN0ZWRDcmVkZW50aWFscyI6W3siUmVxdWVzdGVkQ3JlZGVudGlhbCI6eyJhY2NlcHRlZEFjdGl2aXR5IjpbeyJBY2NlcHRlZEFjdGl2aXR5Ijp7ImFjdGl2aXR5R3JvdXAiOiJCT19DQSIsImFjdGl2aXR5VHlwZSI6IklNUExJQ0lUIiwibWlsbGlzZWNvbmRzQWdvIjo5MDAwMDB9fV0sInR5cGUiOiJQQVNTV09SRCJ9fSx7IlJlcXVlc3RlZENyZWRlbnRpYWwiOnsiYWNjZXB0ZWRBY3Rpdml0eSI6W3siQWNjZXB0ZWRBY3Rpdml0eSI6eyJhY3Rpdml0eUdyb3VwIjoiQk9fQ0EiLCJhY3Rpdml0eVR5cGUiOiJHUkFDRV9DT09LSUUiLCJtaWxsaXNlY29uZHNBZ28iOjB9fV0sInR5cGUiOiJUV09fRkFDVE9SIn19XSwicmVxdWVzdGluZ0FwcCI6ImNhIiwicmV0dXJuVXJsIjoiaHR0cHM6XC9cL2NhLXRlc3QuYWR5ZW4uY29tXC9jYVwvY2FcL292ZXJ2aWV3XC9kZWZhdWx0LnNodG1sIiwic2lnbmF0dXJlIjoiVjAwM1M0aTdnaHpwbmt1UFJ6MXBSbkxXV3hhRHdxZjVBSEppK3RtRzdvMUF6TVFRPSJ9fQ%3D%3D).|
 | API key for Live	 |The API key from your [live Customer Area](https://authn-live.adyen.com/authn/ui/login?request=eyJBdXRoblJlcXVlc3QiOnsiYWN0aXZpdHlHcm91cCI6IkJPX0NBIiwiY3JlZHNSZWFzb24iOlsiTG9nZ2luZyBpbiB0byBhcHBsaWNhdGlvbiBjYSJdLCJmb3JjZU5ld1Nlc3Npb24iOiJmYWxzZSIsImZvcmdvdFBhc3N3b3JkVXJsIjoiaHR0cHM6XC9cL2NhLWxpdmUuYWR5ZW4uY29tXC9jYVwvbG9iYnlcL3Bhc3N3b3JkLXJlc2V0XC9mb3Jnb3QtcGFzc3dvcmQiLCJyZXF1ZXN0VGltZSI6IjIwMjEtMTEtMDVUMTY6MDI6MTIrMDE6MDAiLCJyZXF1ZXN0ZWRDcmVkZW50aWFscyI6W3siUmVxdWVzdGVkQ3JlZGVudGlhbCI6eyJhY2NlcHRlZEFjdGl2aXR5IjpbeyJBY2NlcHRlZEFjdGl2aXR5Ijp7ImFjdGl2aXR5R3JvdXAiOiJCT19DQSIsImFjdGl2aXR5VHlwZSI6IklNUExJQ0lUIiwibWlsbGlzZWNvbmRzQWdvIjo5MDAwMDB9fV0sInR5cGUiOiJQQVNTV09SRCJ9fSx7IlJlcXVlc3RlZENyZWRlbnRpYWwiOnsiYWNjZXB0ZWRBY3Rpdml0eSI6W3siQWNjZXB0ZWRBY3Rpdml0eSI6eyJhY3Rpdml0eUdyb3VwIjoiQk9fQ0EiLCJhY3Rpdml0eVR5cGUiOiJHUkFDRV9DT09LSUUiLCJtaWxsaXNlY29uZHNBZ28iOjB9fV0sInR5cGUiOiJUV09fRkFDVE9SIn19XSwicmVxdWVzdGluZ0FwcCI6ImNhIiwicmV0dXJuVXJsIjoiaHR0cHM6XC9cL2NhLWxpdmUuYWR5ZW4uY29tXC9jYVwvY2FcL292ZXJ2aWV3XC9kZWZhdWx0LnNodG1sIiwic2lnbmF0dXJlIjoiVjAwMlNYZDdiK3pSbEQ2RFd1U1pcLzVDWDBMbWtkaFJkajlheFZDT1F4b0xlc2V0UT0ifX0%3D). |
 | Client key for Test	 |	The client key from your [test Customer Area](https://authn-test.adyen.com/authn/ui/login?request=eyJBdXRoblJlcXVlc3QiOnsiYWN0aXZpdHlHcm91cCI6IkJPX0NBIiwiY3JlZHNSZWFzb24iOlsiTG9nZ2luZyBpbiB0byBhcHBsaWNhdGlvbiBjYSJdLCJmb3JjZU5ld1Nlc3Npb24iOiJmYWxzZSIsImZvcmdvdFBhc3N3b3JkVXJsIjoiaHR0cHM6XC9cL2NhLXRlc3QuYWR5ZW4uY29tXC9jYVwvbG9iYnlcL3Bhc3N3b3JkLXJlc2V0XC9mb3Jnb3QtcGFzc3dvcmQiLCJyZXF1ZXN0VGltZSI6IjIwMjEtMTEtMDVUMTY6MDE6MTcrMDE6MDAiLCJyZXF1ZXN0ZWRDcmVkZW50aWFscyI6W3siUmVxdWVzdGVkQ3JlZGVudGlhbCI6eyJhY2NlcHRlZEFjdGl2aXR5IjpbeyJBY2NlcHRlZEFjdGl2aXR5Ijp7ImFjdGl2aXR5R3JvdXAiOiJCT19DQSIsImFjdGl2aXR5VHlwZSI6IklNUExJQ0lUIiwibWlsbGlzZWNvbmRzQWdvIjo5MDAwMDB9fV0sInR5cGUiOiJQQVNTV09SRCJ9fSx7IlJlcXVlc3RlZENyZWRlbnRpYWwiOnsiYWNjZXB0ZWRBY3Rpdml0eSI6W3siQWNjZXB0ZWRBY3Rpdml0eSI6eyJhY3Rpdml0eUdyb3VwIjoiQk9fQ0EiLCJhY3Rpdml0eVR5cGUiOiJHUkFDRV9DT09LSUUiLCJtaWxsaXNlY29uZHNBZ28iOjB9fV0sInR5cGUiOiJUV09fRkFDVE9SIn19XSwicmVxdWVzdGluZ0FwcCI6ImNhIiwicmV0dXJuVXJsIjoiaHR0cHM6XC9cL2NhLXRlc3QuYWR5ZW4uY29tXC9jYVwvY2FcL292ZXJ2aWV3XC9kZWZhdWx0LnNodG1sIiwic2lnbmF0dXJlIjoiVjAwM1M0aTdnaHpwbmt1UFJ6MXBSbkxXV3hhRHdxZjVBSEppK3RtRzdvMUF6TVFRPSJ9fQ%3D%3D).|
@@ -118,8 +118,8 @@ For most payment methods, this is enough to have them rendered by the plugin.
 
 The following payment methods need some additional configuration:
 
-* [Buy Now Pay Later payment methods](https://github.com/Adyen/adyen-prestashop/wiki#set-up-buy-now-pay-later-payment-methods)
-* [Apple Pay](https://github.com/Adyen/adyen-prestashop/wiki#set-up-apple-pay)
+* [Buy Now Pay Later payment methods](https://github.com/Adyen/adyen-prestashop/wiki/Installation-and-Setup#set-up-buy-now-pay-later-payment-methods)
+* [Apple Pay](https://github.com/Adyen/adyen-prestashop/wiki/Installation-and-Setup#set-up-apple-pay)
 
 ## Set up Buy Now Pay Later payment methods
 
@@ -127,7 +127,7 @@ Buy now, pay later (open invoice) payment methods like Klarna and Afterpay requi
 To ensure your shoppers understand what data you are collecting:
 
 1. In your PrestaShop back office, go to **International** > **Translations**.
-2. Open the shop forms [labels](https://github.com/Adyen/adyen-prestashop/wiki#labels) for your language and enter localized address line labels to collect the street name and the house number or name. For example, for English:
+2. Open the shop forms [labels](https://github.com/Adyen/adyen-prestashop/wiki/Installation-and-Setup#labels) for your language and enter localized address line labels to collect the street name and the house number or name. For example, for English:
 * First address line with the ID Address: Change the label to **Street**.
 * Second address line with the ID Address Complement: Change the label to **House number or name**.
 3. Select **Save**.
@@ -145,17 +145,17 @@ With the default PrestaShop configuration, to find labels:
 To accept [Apple Pay](https://docs.adyen.com/payment-methods/apple-pay) payments with Adyen's PrestaShop plugin, you need to:
 
 1. Follow the instructions to [enable Apple Pay with your own certificate](https://docs.adyen.com/payment-methods/apple-pay/enable-apple-pay).
-2. Fill out the **Apple Pay merchant name** and **Apple Pay merchant identifier** fields in your [PrestaShop back office](https://github.com/Adyen/adyen-prestashop/wiki#step-5-set-up-the-plugin-in-prestashop-back-office).
+2. Fill out the **Apple Pay merchant name** and **Apple Pay merchant identifier** fields in your [PrestaShop back office](https://github.com/Adyen/adyen-prestashop/wiki/Installation-and-Setup#step-5-set-up-the-plugin-in-prestashop-back-office).
 
 Apple Pay is only available in the Safari browser.
 
 # Step 7: Set up a cron job
 
-As described previously, you should [set up webhook notifications](https://github.com/Adyen/adyen-prestashop/wiki#step-4-set-up-notifications) to receive important updates about the payment status. While the plugin offers an option to process the notifications upon receiving them, it may cause your server to try processing them too often and thus use extra resources.
+As described previously, you should [set up webhook notifications](https://github.com/Adyen/adyen-prestashop/wiki/Installation-and-Setup#step-4-set-up-notifications) to receive important updates about the payment status. While the plugin offers an option to process the notifications upon receiving them, it may cause your server to try processing them too often and thus use extra resources.
 
 To avoid that, you need to set up a cron job and run it every minute. PrestaShop doesn't provide a cron service so you need to create a job outside of PrestaShop.
 
-1. Use the cron utility on your Linux instance or an external cron job service to create a cron job that runs every minute and calls your website URL. This must be the URL with the secure token attached, as shown under the **Secure token for cron job** field in the admin panel (see [set up the plugin in your PrestaShop back end](https://github.com/Adyen/adyen-prestashop/wiki#step-5-set-up-the-plugin-in-prestashop-back-office) ).
+1. Use the cron utility on your Linux instance or an external cron job service to create a cron job that runs every minute and calls your website URL. This must be the URL with the secure token attached, as shown under the **Secure token for cron job** field in the admin panel (see [set up the plugin in your PrestaShop back end](https://github.com/Adyen/adyen-prestashop/wiki/Installation-and-Setup#step-5-set-up-the-plugin-in-prestashop-back-office) ).
 
 2. Test whether the cron job works correctly:
 
@@ -230,12 +230,12 @@ After issuing the refund, the order status changes to **Refunded** and a credit 
 # Shopper emails
 When the payment for an order has been completed (the order status is updated to **Payment Accepted**), PrestaShop automatically sends an order confirmation email to the shopper.
 
-The order confirmation email is the only email that is sent by default. You can also [configure other status updates to trigger emails](https://github.com/Adyen/adyen-prestashop/wiki#send-an-email-when-the-order-status-has-changed), and [customize the text in the email](https://github.com/Adyen/adyen-prestashop/wiki#customize-the-text-in-an-email).
+The order confirmation email is the only email that is sent by default. You can also [configure other status updates to trigger emails](https://github.com/Adyen/adyen-prestashop/wiki/Installation-and-Setup#send-an-email-when-the-order-status-has-changed), and [customize the text in the email](https://github.com/Adyen/adyen-prestashop/wiki/Installation-and-Setup#customize-the-text-in-an-email).
 
 ## PrestaShop version 1.6
 On PrestaShop version 1.6, shoppers paying with a redirect payment method (such as iDEAL, or a card payment that was [routed to 3D Secure 1)](https://docs.adyen.com/online-payments/3d-secure/native-3ds2#payments-routed-to-3d-secure-1) will already get the order confirmation email when being redirected to the payment page. This means that a shopper might get the order conformation email, even though they did not complete the payment.
 
-To make sure that the email sent to the shopper is accurate, you can [customize the order confirmation email](https://github.com/Adyen/adyen-prestashop/wiki#customize-the-text-in-an-email) to say that you are waiting for the payment to completed.
+To make sure that the email sent to the shopper is accurate, you can [customize the order confirmation email](https://github.com/Adyen/adyen-prestashop/wiki/Installation-and-Setup#customize-the-text-in-an-email) to say that you are waiting for the payment to completed.
 
 ## Send an email when the order status has changed
 
@@ -248,7 +248,7 @@ To send an email to the shopper when their order status has changed:
 3. Select the **Send an email to the customer when his/her order status has changed** option.
 A **Template** drop-down menu will appear.
 4. Select the email template to be sent when the order is updated to this status.
-The email template determines which information is included in the email, for example product details, or additional information about the shipping. You can additionally [customize the text in each template](https://github.com/Adyen/adyen-prestashop/wiki#customize-the-text-in-an-email).
+The email template determines which information is included in the email, for example product details, or additional information about the shipping. You can additionally [customize the text in each template](https://github.com/Adyen/adyen-prestashop/wiki/Installation-and-Setup#customize-the-text-in-an-email).
 
 ## Customize the text in an email
 
