@@ -62,3 +62,6 @@ Before you begin to integrate, make sure you have followed the [Get started with
 4. [Logs](https://github.com/Adyen/adyen-prestashop/wiki/Logs)
     * [Downloading the logs](https://github.com/Adyen/adyen-prestashop/wiki/Logs#downloading-the-logs)
     * [Finding the logs](https://github.com/Adyen/adyen-prestashop/wiki/Logs#finding-the-logs)
+5. [Go-live checklist](https://github.com/Adyen/adyen-prestashop/wiki/Go-live-checklist)
+6. [Upgrade the Plugin](https://github.com/Adyen/adyen-prestashop/wiki/Upgrade-the-Plugin)
+7. [Troubleshooting](https://github.com/Adyen/adyen-prestashop/wiki/Troubleshooting)
