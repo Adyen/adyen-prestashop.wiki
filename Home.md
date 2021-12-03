@@ -194,9 +194,9 @@ To avoid that, you need to set up a cron job and run it every minute. PrestaShop
 
 2. Test whether the cron job works correctly:
 
-a. Enable the cron job.
-b. Place a test order with a successful payment.
-c. Verify that you have a new log file **adyen_notification.log** in your **/logs/adyen** folder. It can take a few minutes before the file appears.
+   1. Enable the cron job.
+   2. Place a test order with a successful payment.
+   3. Verify that you have a new log file **adyen_notification.log** in your **/logs/adyen** folder. It can take a few minutes before the file appears.
 
 # Step 8 (optional): Validating the plugin
 
