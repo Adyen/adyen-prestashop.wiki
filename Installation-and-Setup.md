@@ -142,7 +142,7 @@ With the default PrestaShop configuration, to find labels:
 
 ## Set up Apple Pay
 
-[Apple Pay](https://docs-admin.is.adyen.com/payment-methods/apple-pay) is available in plugin version 3.2.0 or later.
+[Apple Pay](https://docs.adyen.com/payment-methods/apple-pay) is available in plugin version 3.2.0 or later.
 
 The PrestaShop plugin supports Apple Pay through mass enablement. To accept these payments with Adyen's PrestaShop plugin, you need to:
 
@@ -166,9 +166,25 @@ Use Apple's test card numbers to test your integration.
 
 For a full list of test cards and instructions how to add these to your test device, see [Sandbox testing](https://developer.apple.com/apple-pay/sandbox-testing/) on Apple's Developer website.
 
-Check the status of an Apple Pay test payment in **{your Customer Area}(https://ca-test.adyen.com/) **> Transactions >  Payments.**
+Check the status of an Apple Pay test payment in **[your Customer Area](https://ca-test.adyen.com/) > Transactions >  Payments.**
 
 Apple Pay is only available in the Safari browser.
+
+## Set up Google Pay
+
+To accept [Google Pay](https://docs.adyen.com/payment-methods/google-pay) payments with Adyen's PrestaShop plugin, you need to:
+
+1. Add Google Pay to your [Customer Area](https://docs-admin.is.adyen.com/plugins/supported-payment-methods#add-payment-methods-to-your-account).
+2. Fill out the **Google Pay gateway merchant ID** and the **Google Pay merchant identifier** fields in your PrestaShop back office.
+
+### Before you go live
+Make sure your API credential has the **API Clientside Encryption Payments role.** Check this in your [live Customer Area](https://ca-live.adyen.com/) or ask your Admin user to verify.
+Contact our [Support Team](https://www.adyen.help/hc/en-us/requests/new) and submit a request to configure your Google Pay [merchantID](https://developers.google.com/pay/api/web/guides/test-and-deploy/deploy-production-environment#obtain-your-merchantID).
+Complete all of the steps in the Google Pay API [deploy to production documentation for Web](https://developers.google.com/pay/api/web/guides/test-and-deploy/deploy-production-environment).
+In the live environment, note that Google Pay will only be available if:
+
+* The shopper is logged in to their Google account.
+* The shopper has at least one valid payment method on their Google Pay account.
 
 # Step 7: Set up a cron job
 
