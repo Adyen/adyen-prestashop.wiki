@@ -63,7 +63,24 @@ To set up notifications in your Adyen account:
 8. Select **Save Configuration.**
 Contact our [Support Team](https://www.adyen.help/hc/en-us/requests/new?ticket_form_id=360000705420) to enable **OFFER_CLOSED** notifications as part of your [standard notifications](https://docs.adyen.com/development-resources/webhooks/understand-notifications#additional-configuration).
 
-# Step 5: Set up the plugin in PrestaShop back office
+# Step 5: Set up capture delay
+
+For credit cards, a payment is completed in two steps in the same API call:
+
+1. Authorisation – The payment details of the shopper are verified, and the funds are reserved.
+2. Capture – The reserved funds are transferred from the shopper to your account.
+
+You can only perform the capture automatically in PrestaShop after the payment has been authorised.
+
+To change the capture delay: 
+
+Log in to your [Customer Area](https://ca-test.adyen.com/) with your merchant-level account.
+Go to **Account > Account settings.**
+In the **Capture Delay** drop-down menu, select:
+* **immediate** if you want payments to be captured immediately after authorisation (this is the default setting).
+Select **Submit.**
+
+# Step 6: Set up the plugin in PrestaShop back office
 
 In your PrestaShop back office, go to:
 * **Modules and Services** if you are using version 1.6.
@@ -106,7 +123,7 @@ Fill out the following fields:
 
 `If an original translation contains special syntax, such as %d or %s, the modified translation should also contain the same special syntax.`
 
-# Step 6: Set up payment methods
+# Step 7: Set up payment methods
 
 To enable a payment method, you need to [add it in your Customer Area](https://docs.adyen.com/plugins/supported-payment-methods#add-payment-methods-to-your-account).
 
@@ -186,7 +203,7 @@ In the live environment, note that Google Pay will only be available if:
 * The shopper is logged in to their Google account.
 * The shopper has at least one valid payment method on their Google Pay account.
 
-# Step 7: Set up a cron job
+# Step 8: Set up a cron job
 
 As described previously, you should [set up webhook notifications](https://github.com/Adyen/adyen-prestashop/wiki/Installation-and-Setup#step-4-set-up-notifications) to receive important updates about the payment status. While the plugin offers an option to process the notifications upon receiving them, it may cause your server to try processing them too often and thus use extra resources.
 
@@ -200,7 +217,7 @@ To avoid that, you need to set up a cron job and run it every minute. PrestaShop
    2. Place a test order with a successful payment.
    3. Verify that you have a new log file **adyen_notification.log** in your **/logs/adyen** folder. It can take a few minutes before the file appears.
 
-# Step 8 (optional): Validating the plugin
+# Step 9 (optional): Validating the plugin
 
 After you have installed and configured the plugin, you can validate the setup.
 
@@ -221,7 +238,7 @@ If everything is set up correctly, you will see a message with a green overlay. 
 
 `The validation only checks if there are empty configuration values in the plugin configuration fields. It does not validate if the values in the input field are correct.`
 
-# Step 9: Make test payments
+# Step 10: Make test payments
 
 After you've set up the plugin, use our [test card numbers](https://docs.adyen.com/development-resources/test-cards/test-card-numbers) to make test payments.
 
