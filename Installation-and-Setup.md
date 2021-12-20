@@ -158,11 +158,12 @@ The PrestaShop plugin supports Apple Pay through mass enablement. To accept thes
 ### Testing
 Use Apple's test card numbers to test your integration.
 
-| **Card Type** |Card number|Expiry date|CVC/CID
+| **Card Type** |Card number|Expiry date|CVC/CID |
 | ------------- | ------------- || ------------- | ------------- |
-Discover|6011 0009 9446 2780|11/2022|111
-Mastercard|5204 2452 5000 1488|11/2022|111
-Visa|4761 1200 1000 0492|11/2022|533
+|Discover|6011 0009 9446 2780|11/2022|111|
+|Mastercard|5204 2452 5000 1488|11/2022|111|
+|Visa|4761 1200 1000 0492|11/2022|533|
+
 For a full list of test cards and instructions how to add these to your test device, see [Sandbox testing](https://developer.apple.com/apple-pay/sandbox-testing/) on Apple's Developer website.
 
 Check the status of an Apple Pay test payment in **{your Customer Area}(https://ca-test.adyen.com/) **> Transactions >  Payments.**
