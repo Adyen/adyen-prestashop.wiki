@@ -142,10 +142,30 @@ With the default PrestaShop configuration, to find labels:
 
 ## Set up Apple Pay
 
-To accept [Apple Pay](https://docs.adyen.com/payment-methods/apple-pay) payments with Adyen's PrestaShop plugin, you need to:
+[Apple Pay](https://docs-admin.is.adyen.com/payment-methods/apple-pay) is available in plugin version 3.2.0 or later.
 
-1. Follow the instructions to [enable Apple Pay with your own certificate](https://docs.adyen.com/payment-methods/apple-pay/enable-apple-pay).
-2. Fill out the **Apple Pay merchant name** and **Apple Pay merchant identifier** fields in your [PrestaShop back office](https://github.com/Adyen/adyen-prestashop/wiki/Installation-and-Setup#step-5-set-up-the-plugin-in-prestashop-back-office).
+The PrestaShop plugin supports Apple Pay through mass enablement. To accept these payments with Adyen's PrestaShop plugin, you need to:
+
+1. Download and unzip the domain association file.
+2. Host the domain association file with the name **apple-developer-merchantid-domain-association** on each domain you want to use, under the following path:
+`/.well-known/apple-developer-merchantid-domain-association`
+3. Add Apple Pay as a payment method in your [live Customer Area](https://ca-live.adyen.com/) and provide the following information:
+* Your main website URL. For example https://www.mystore.com.
+* Other domains you use for your shop website. For example https://www.mystore1.com or https://www.mystore2.com.
+* Optional: Any additional shop websites.
+4. Fill out the **Apple Pay merchant name** and **Apple Pay merchant identifier** fields in your [PrestaShop back office](https://docs-admin.is.adyen.com/sandbox/plugins/prestashop#set-up-prestashop).
+
+### Testing
+Use Apple's test card numbers to test your integration.
+
+| **Card Type** |Card number|Expiry date|CVC/CID
+| ------------- | ------------- || ------------- | ------------- |
+Discover|6011 0009 9446 2780|11/2022|111
+Mastercard|5204 2452 5000 1488|11/2022|111
+Visa|4761 1200 1000 0492|11/2022|533
+For a full list of test cards and instructions how to add these to your test device, see [Sandbox testing](https://developer.apple.com/apple-pay/sandbox-testing/) on Apple's Developer website.
+
+Check the status of an Apple Pay test payment in **{your Customer Area}(https://ca-test.adyen.com/) **> Transactions >  Payments.**
 
 Apple Pay is only available in the Safari browser.
 
