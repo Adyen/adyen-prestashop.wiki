@@ -55,7 +55,7 @@ In the Adyen Customer Area, you can verify if there are any issues with the endp
 
 If you receive an error, some of the possible reasons are:
 
-* The notification username and password within the [required settings](https://github.com/Adyen/adyen-prestashop/wiki#step-6-set-up-payment-methods) do not match the authentication credentials within Adyen. Mixing the live and test credentials usually causes this.
+* The notification username and password within the [required settings](https://github.com/Adyen/adyen-prestashop/wiki#step-7-set-up-payment-methods) do not match the authentication credentials within Adyen. Mixing the live and test credentials usually causes this.
 * IP address validation or server issues (often results to a 302 or 401 error).
 
 
@@ -94,10 +94,10 @@ If you find the above error, make sure that the [payment method is set up](https
 ### Payment methods not showing up
 If a payment method is not showing up in your checkout, check the following:
 
-* Does this payment method require any [additional set up](https://github.com/Adyen/adyen-prestashop/wiki#step-6-set-up-payment-methods) ?
+* Does this payment method require any [additional set up](https://github.com/Adyen/adyen-prestashop/wiki#step-7-set-up-payment-methods) ?
 * Does the /paymentMethods API request include the correct country and currency combination for the payment method? Use the `var/logs/adyen/info.log` file to look this up.
 * Is the payment method included in the `/paymentMethods` API response? Use the `var/logs/adyen/info.log` file to look this up.
-* Is the `displayPaymentTop` [hook](https://github.com/Adyen/adyen-prestashop/wiki#step-6-set-up-payment-methods) present? This call is enabled by default and is initiated from the `themes/classic/templates/checkout/_partials/steps/payment.tpl` template file.
+* Is the `displayPaymentTop` [hook](https://github.com/Adyen/adyen-prestashop/wiki#step-7-set-up-payment-methods) present? This call is enabled by default and is initiated from the `themes/classic/templates/checkout/_partials/steps/payment.tpl` template file.
 
 ## Step 5: Check for customizations
 
