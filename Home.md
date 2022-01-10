@@ -12,14 +12,12 @@ You can find the Adyen Payment plugin for PrestaShop here or in [PrestaShop Mark
 * **Revenue Protect** - Use our [risk management system](https://docs.adyen.com/get-started-with-adyen/payment-glossary#risk-management-revenueprotect) to identify and block fraudsters, while reducing friction for legitimate shoppers. You can either fully automate the risk management process, or add [manual review](https://docs.adyen.com/risk-management/case-management) for certain payments.** 
 
 # Supported versions
-`As of 31 December 2021 no bug fixes or new features will be released for PrestaShop 1.6.x.`
 
-`After 31 December 2022, you will not be able to use our plugin with PrestaShop 1.6.x.`
 
 This documentation reflects the latest version of the plugin. You can find the latest version on [GitHub](https://github.com/Adyen/adyen-prestashop/releases). Our plugin supports the following:
 
 * PrestaShop version 1.7.0.0 or later.
-* PrestaShop version 1.6.x (deprecated). Please reach out to your sales manager if you are using this version.
+* Please reach out to your sales manager if you are using version 1.6.
 
 We cannot offer support if you are not using the default PrestaShop checkout.  We do not recommend customizing the plugin, because this could make it harder to upgrade and maintain your integration. If you decide to customize, we recommend that you:
 
