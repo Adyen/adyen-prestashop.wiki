@@ -10,6 +10,41 @@ You can find the Adyen Payment plugin for PrestaShop here or in [PrestaShop Mark
 * **Local payment methods** – Accept local payment methods including [iDEAL](https://docs.adyen.com/payment-methods/ideal), [Sofort](https://docs.adyen.com/payment-methods/sofort), [Klarna](https://docs.adyen.com/payment-methods/klarna), [giropay](https://docs.adyen.com/payment-methods/giropay), [Google Pay](https://docs.adyen.com/payment-methods/google-pay), and [many others](https://docs.adyen.com/plugins/supported-payment-methods).
 * [Tokenization](https://docs.adyen.com/online-payments/tokenization) – Offer returning shoppers a faster checkout experience by saving their card details.
 * **Revenue Protect** - Use our [risk management system](https://docs.adyen.com/get-started-with-adyen/payment-glossary#risk-management-revenueprotect) to identify and block fraudsters, while reducing friction for legitimate shoppers. You can either fully automate the risk management process, or add [manual review](https://docs.adyen.com/risk-management/case-management) for certain payments.** 
+| Feature | Support |
+| -------------    | ----------- |
+| **Integration Supported** |
+| Cards Integration | [Checkout API (component)](https://docs.adyen.com/online-payments/web-components#how-it-works) |
+| LPM Integration | [Checkout API (component)](https://docs.adyen.com/online-payments/web-components#how-it-works) |
+| [Pay by link](https://docs.adyen.com/unified-commerce/pay-by-link) | No |
+| [POS Integration](https://docs.adyen.com/point-of-sale) | No |
+| [Gift Cards](https://docs.adyen.com/payment-methods/gift-cards) | Checkout API - fallback to HPP |
+| [**Tokenization**](https://docs.adyen.com/online-payments/tokenization) |
+| Tokenize card details for one-off | No |
+| Tokenize local payment methods for one-off | No |
+| Subscriptions | Checkout API - fallback to HPP |
+| Card Installments | No |
+| **Payment & order management** |
+| [Cancel](https://docs.adyen.com/api-explorer/#/CheckoutService/v68/post/cancels) | No |
+| [Full capture](https://docs.adyen.com/issuing/payment-stages#captures) | Yes |
+| [Partial capture](https://docs.adyen.com/online-payments/capture#partial-capture) | No |
+| [Multiple partial capture](https://docs.adyen.com/online-payments/capture#multiple-partial-captures) | No |
+| [Auto capture](https://docs.adyen.com/online-payments/capture#automatic-capture) | Yes |
+| [Manual capture](https://docs.adyen.com/online-payments/capture#manual-capture) | No |
+| **Authorization** |
+| [Level 2/3 data sending](https://docs.adyen.com/payment-methods/cards/send-additional-data-for-cards) | Yes |
+| [Zero-value auth](https://docs.adyen.com/get-started-with-adyen/payment-glossary#zero-value-auth) | No |
+| **[Revenue Protect](https://docs.adyen.com/get-started-with-adyen/payment-glossary#risk-management-revenueprotect)**  |
+| [3D Secure 1](https://docs.adyen.com/online-payments/3d-secure) | Yes |
+| [3D Secure 2.0](https://docs.adyen.com/online-payments/3d-secure#authentication-flows) | Yes |
+| Order Status updated when in manual review | No |
+| Show [risk score](https://docs.adyen.com/risk-management#risk-rules) in order payment information | No | 
+| **[Refunds](https://docs.adyen.com/issuing/payment-stages#refunds)** |
+| Full Refunds | Yes |
+| Partial Refunds | No |
+| Refunds Available from the Customer Area only | No |
+| **Other/Additional** |
+| [MOTO (mail order, telephone order)](https://docs.adyen.com/get-started-with-adyen/payment-glossary#mail-ordertelephone-order-moto) | No |
+| Include open invoice data into request | Yes |
 
 # Supported versions
 
