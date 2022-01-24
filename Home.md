@@ -4,6 +4,20 @@ Our plugin for PrestaShop allows you to accept credit cards and local payment me
 
 You can find the Adyen Payment plugin for PrestaShop here or in [PrestaShop Marketplace](https://addons.prestashop.com/en/express-checkout-process/48042-adyen-the-payments-platform-built-for-growth.html)
 
+# Supported versions
+
+
+This documentation reflects the latest version of the plugin. You can find the latest version on [GitHub](https://github.com/Adyen/adyen-prestashop/releases). Our plugin supports the following:
+
+* PrestaShop version 1.7.0.0 or later.
+* Please reach out to your sales manager if you are using version 1.6.
+
+We cannot offer support if you are not using the default PrestaShop checkout.  We do not recommend customizing the plugin, because this could make it harder to upgrade and maintain your integration. If you decide to customize, we recommend that you:
+
+* Keep track of the custom code added to your integration.
+* Create an issue on [GitHub](https://github.com/Adyen/adyen-prestashop/releases) if you want to request a new feature for the plugin.
+
+
 # Supported Features & Local Payment Methods (LPM)
 
 **The Adyen Prestashop plugin supports the following LPMs:**
@@ -45,21 +59,6 @@ American Express, Bancontact(via the card component), CARNET, Cartes Bancaires, 
 | **Other/Additional** |
 | [MOTO (mail order, telephone order)](https://docs.adyen.com/get-started-with-adyen/payment-glossary#mail-ordertelephone-order-moto) | No |
 | Include open invoice data into request | Yes |
-
-
-
-# Supported versions
-
-
-This documentation reflects the latest version of the plugin. You can find the latest version on [GitHub](https://github.com/Adyen/adyen-prestashop/releases). Our plugin supports the following:
-
-* PrestaShop version 1.7.0.0 or later.
-* Please reach out to your sales manager if you are using version 1.6.
-
-We cannot offer support if you are not using the default PrestaShop checkout.  We do not recommend customizing the plugin, because this could make it harder to upgrade and maintain your integration. If you decide to customize, we recommend that you:
-
-* Keep track of the custom code added to your integration.
-* Create an issue on [GitHub](https://github.com/Adyen/adyen-prestashop/releases) if you want to request a new feature for the plugin.
 
 
 # Before you begin
