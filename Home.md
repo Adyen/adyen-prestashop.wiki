@@ -20,9 +20,6 @@ We cannot offer support if you are not using the default PrestaShop checkout.  W
 
 # Supported Features & Local Payment Methods (LPM)
 
-**The Adyen Prestashop plugin supports the following LPMs:**
-
-American Express, Bancontact(via the card component), CARNET, Cartes Bancaires, China UnionPay, Diners, Discover, Elo, Hipercard, JCB, Maestro, Mastercard, Troy, Visa, Multibanco, SEPA Direct Debit, BLIK, iDEAL, Interac Online, Sofort, Klarna - Pay now, Trustly, 3x 4x Oney, Afterpay, Klarna - Pay later, Klarna - Pay over time, Gift Cards, Apple Pay, Google Pay, PayPal.
 
 | Feature | Support |
 | -------------    | ----------- |
