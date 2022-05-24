@@ -30,7 +30,7 @@ We cannot offer support if you are not using the default PrestaShop checkout.  W
 | [POS Integration](https://docs.adyen.com/point-of-sale) | No |
 | [Gift Cards](https://docs.adyen.com/payment-methods/gift-cards) | Checkout API - fallback to HPP |
 | [**Tokenization**](https://docs.adyen.com/online-payments/tokenization) |
-| Tokenize card details for one-off | No |
+| Tokenize card details for one-off | Yes |
 | Tokenize local payment methods for one-off | No |
 | Subscriptions | Checkout API - fallback to HPP |
 | Card Installments | No |
