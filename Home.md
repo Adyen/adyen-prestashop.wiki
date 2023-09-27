@@ -51,7 +51,7 @@ We cannot offer support if you are not using the default PrestaShop checkout.  W
 | Show [risk score](https://docs.adyen.com/risk-management#risk-rules) in order payment information | No | 
 | **[Refunds](https://docs.adyen.com/issuing/payment-stages#refunds)** |
 | Full Refunds | Yes |
-| Partial Refunds | No |
+| Partial Refunds | Yes |
 | Refunds Available from the Customer Area only | No |
 | **Other/Additional** |
 | [MOTO (mail order, telephone order)](https://docs.adyen.com/get-started-with-adyen/payment-glossary#mail-ordertelephone-order-moto) | No |
