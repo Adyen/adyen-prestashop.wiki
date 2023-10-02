@@ -348,3 +348,43 @@ The migration process will migrate configured connection credentials, payment me
 All payment methods that are not supported by the new plugin will be deactivated. In the case of a multistore environment, after the migration process ends, payment methods will be available in shops where a valid API key is present. The merchant will have to manually reconnect and configure a plugin for every PrestaShop sub-store where an invalid API key was detected.
 
 Since integration cannot keep track of which orders were captured before the migration process, the integration will enable all actions for those orders (cancel, capture, refund). It will rely on Adyen API to refuse invalid actions.
+
+********
+
+
+# Release notes
+
+We are excited to introduce a significant update to the PrestaShop plugin, packed with a fresh and enhanced user experience (UI/UX). Version 5.0.0 brings forth a range of new features, improvements, and optimizations that elevate your store's capabilities.
+
+**What's Changed**
+
+- **New admin user interface and experience** - Navigate effortlessly through an enhanced interface designed for simplicity and seamless plugin configuration.
+- **Expanded payment method options** - Introducing [new supported payment methods](https://github.com/Adyen/adyen-prestashop/wiki#supported-payment-methods), giving customers more choices and convenience during checkout.
+- **Payment methods as a full express option** - Offer customers more options with new supported payment methods, including the checkout express lineup: Apple Pay, Google Pay, Amazon Pay, and Paypal.
+- **Revamped checkout -** Benefit from the latest version of Adyen's Checkout API, but also with the new implementation of the checkout and payment process that meets PrestaShop best practices.
+- **Partial refunds** - Easily process partial refunds, providing greater flexibility in handling customer returns.
+- **Partial capture** - Seamlessly capture funds partially, granting you flexibility in managing complex orders.
+- **Capture control** - Choose between manual and auto-capture of funds, tailoring the payment process to your business needs.
+- **Advanced data sending -** [Send L2 and L3 data for enhanced transaction insights](https://docs.adyen.com/payment-methods/cards/enhanced-scheme-data/), facilitating smoother business operations.
+- **Risk score visibility** - View risk scores in order payment details, assisting in informed decision-making and fraud prevention.
+- **Adyen Giving** - Enable charitable donations through [Adyen Giving](https://www.adyen.com/en_GB/social-responsibility/giving), allowing your customers to contribute effortlessly during transactions.
+
+**Migration From Older Versions**
+
+To benefit from all these exciting enhancements, simply update your current plugin to version 5.0.0 through the PrestaShop Moudule Manager. If you are on an older version of the Adyen plugin (version 4.0.7 or older), we **strongly recommend** reviewing [migration notes](https://github.com/Adyen/adyen-prestashop/wiki#migrating-from-the-older-version) here before migrating to this major version.
+
+Additionally, it is strongly recommended that migration from the previous version to the new major version is performed on the test environment first.
+
+
+# Help
+ 
+We are happy to help and answer any of your questions as quickly as possible, therefore please follow the channels of communication below! :) 
+ 
+If you have encountered issue with Adyen plugin for Shopware 5, you can either:
+- [Create a GitHub issue](https://github.com/Adyen/adyen-shopware5/issues/new/choose) for a bug or feature request.
+- Contact [Adyen Support team](https://www.adyen.help/hc/en-us/requests/new?ticket_form_id=360000705420) - log into your Adyen Customer Area and raise a ticket: through the Test ([https://ca-test.adyen.com/](https://ca-test.adyen.com/)) or Live ([https://ca-live.adyen.com/](https://ca-live.adyen.com/)) environments and provide your plugin version and other relevant information, for example screenshots or logs.
+
+
+
+
+
