@@ -119,9 +119,10 @@ Adyen PrestaShop integration supports PrestaShop versions 1.7.5.0 and up.
 
 Adyen PrestaShop integrations support configuring multiple sub shops within one PrestaShop administration panel. You can select the store context at any time during the integration configuration by using the store switcher.
 
-![](https://lh3.googleusercontent.com/qmMIBa1lcizZe2QrAI92hfkLWoyHVNjJOpHOFNzipTd0o5apG8YWz_aIFnQWg_prFqhXgtb-50kPmAY8h9oj-y6yYrs1MXRo5nmt7ZvxBRFwC8zl5p7CS-kvP3CY87Dl35iguxrXBorCrWgvExFh8b0)
+![screenshot of the store switcher](https://lh3.googleusercontent.com/qmMIBa1lcizZe2QrAI92hfkLWoyHVNjJOpHOFNzipTd0o5apG8YWz_aIFnQWg_prFqhXgtb-50kPmAY8h9oj-y6yYrs1MXRo5nmt7ZvxBRFwC8zl5p7CS-kvP3CY87Dl35iguxrXBorCrWgvExFh8b0)
 
-\[screenshot of the store switcher]
+![screenshot of the store switcher](https://lh4.googleusercontent.com/M26SjF2WWGSTFCaybxmlSz_xdivlhxcbeNFd2u1-pNPII5aVxhYpLBi1mvJbYJrUoy-sNsrjdBbqF0G4QvHH_I445OY3xvCRLA6urohAcWEinuxmr_mD_yevxPqlc-m2g51OZYkScbdfSXmZQqznUJI)
+
 
 
 # Installation and setup
@@ -164,20 +165,17 @@ API key should have the following roles:
 
 To get an API key for your live environment, follow the same steps in your[ live Customer Area](https://authn-live.adyen.com/authn/ui/login?request=eyJBdXRoblJlcXVlc3QiOnsiYWN0aXZpdHlHcm91cCI6IkJPX0NBIiwiY3JlZHNSZWFzb24iOlsiTG9nZ2luZyBpbiB0byBhcHBsaWNhdGlvbiBjYSJdLCJmb3JjZU5ld1Nlc3Npb24iOiJmYWxzZSIsImZvcmdvdFBhc3N3b3JkVXJsIjoiaHR0cHM6XC9cL2NhLWxpdmUuYWR5ZW4uY29tXC9jYVwvbG9iYnlcL3Bhc3N3b3JkLXJlc2V0XC9mb3Jnb3QtcGFzc3dvcmQiLCJyZXF1ZXN0VGltZSI6IjIwMjEtMTEtMDVUMTU6MzM6NDUrMDE6MDAiLCJyZXF1ZXN0ZWRDcmVkZW50aWFscyI6W3siUmVxdWVzdGVkQ3JlZGVudGlhbCI6eyJhY2NlcHRlZEFjdGl2aXR5IjpbeyJBY2NlcHRlZEFjdGl2aXR5Ijp7ImFjdGl2aXR5R3JvdXAiOiJCT19DQSIsImFjdGl2aXR5VHlwZSI6IklNUExJQ0lUIiwibWlsbGlzZWNvbmRzQWdvIjo5MDAwMDB9fV0sInR5cGUiOiJQQVNTV09SRCJ9fSx7IlJlcXVlc3RlZENyZWRlbnRpYWwiOnsiYWNjZXB0ZWRBY3Rpdml0eSI6W3siQWNjZXB0ZWRBY3Rpdml0eSI6eyJhY3Rpdml0eUdyb3VwIjoiQk9fQ0EiLCJhY3Rpdml0eVR5cGUiOiJHUkFDRV9DT09LSUUiLCJtaWxsaXNlY29uZHNBZ28iOjB9fV0sInR5cGUiOiJUV09fRkFDVE9SIn19XSwicmVxdWVzdGluZ0FwcCI6ImNhIiwicmV0dXJuVXJsIjoiaHR0cHM6XC9cL2NhLWxpdmUuYWR5ZW4uY29tXC9jYVwvY2FcL292ZXJ2aWV3XC9kZWZhdWx0LnNodG1sIiwic2lnbmF0dXJlIjoiVjAwMlNnVng4dnNyanFFQTBTbGZkcXV5MmlMOXRneXhFcVEyYU9qcHY2bmFcL2VKWT0ifX0%3D).
 
-You will need to add either the test or the live API key in the integration dashboard, depending on the selected environment, as described in [Step 3](https://docs.google.com/document/d/1KWJ8JPgQCl_lOsksFMrSPoHdT-BSBYfb7DbqHq_W6C8/edit#heading=h.8oy4heswqw0z).
+You will need to add either the test or the live API key in the integration dashboard, depending on the selected environment, as described in [Step 2](https://github.com/Adyen/adyen-prestashop/wiki#step-2-generate-an-api-key).
 
-![](https://lh5.googleusercontent.com/MSnTlVU0OyltHFYbIadbGLxlbII8oPojHoTlqeYiC_-WhBVIDorhF82443kt83I_PxDkZPlIpDuqnmeen6n-XyAofA4WYcda6_6HIA8m5S-tw4RmcCo4QkzWYCHj3qJprVX8bCSsYeUKSucSazndtig)
-
-\[screenshot of the connection page]
+![screenshot of the connection page](https://lh5.googleusercontent.com/MSnTlVU0OyltHFYbIadbGLxlbII8oPojHoTlqeYiC_-WhBVIDorhF82443kt83I_PxDkZPlIpDuqnmeen6n-XyAofA4WYcda6_6HIA8m5S-tw4RmcCo4QkzWYCHj3qJprVX8bCSsYeUKSucSazndtig)
 
 
 ## Step 3: Set up the plugin in PrestaShop back office
 
 After successfully authenticating with the provided API key from step 2, the integration will automatically register the client key and allowed origins on the Adyen API, and you will be requested to select the merchant account to link to the Adyen account. This will automatically generate a HMAC key and register webhooks for that merchant account.
 
-![](https://lh3.googleusercontent.com/_6r6N3A7YPThyfsPX9MsnPrXffn5L4fqrh6clMHI5vyJ9ZSKozQkqtvdHhXz_252LVc70qFZxAnx72spXsD1uIef-Bt-3Hvk8vhPS9TGU4NsiwiVr4Fxxn3bQ_ISu6yq10oecq98nuIocmUzvsu_qfA)
+![screenshot of the merchant account page](https://lh3.googleusercontent.com/_6r6N3A7YPThyfsPX9MsnPrXffn5L4fqrh6clMHI5vyJ9ZSKozQkqtvdHhXz_252LVc70qFZxAnx72spXsD1uIef-Bt-3Hvk8vhPS9TGU4NsiwiVr4Fxxn3bQ_ISu6yq10oecq98nuIocmUzvsu_qfA)
 
-\[screenshot of the merchant account page]
 
 
 ## Step 4: Set up payment methods
@@ -186,15 +184,13 @@ To enable a payment method, you need to [add it in your Customer Area](https://c
 
 All available payment methods will be displayed on the payment methods configuration page.
 
-![](https://lh6.googleusercontent.com/ZOd5eMaq5PtH0K3go_bgknNOtnYEcWufzeYg4hwKK7hpsSQvq5F46PugsXd2bj55MAxhv5nn4D3ZNmoCS6oiTrIdxrOyhX3uzGVOf4op46HnT9eE48WqljaOWTVEBfQSGWedVbWy7W8pGNBTstPsmAU)
+![screenshot of the payment methods page](https://lh6.googleusercontent.com/ZOd5eMaq5PtH0K3go_bgknNOtnYEcWufzeYg4hwKK7hpsSQvq5F46PugsXd2bj55MAxhv5nn4D3ZNmoCS6oiTrIdxrOyhX3uzGVOf4op46HnT9eE48WqljaOWTVEBfQSGWedVbWy7W8pGNBTstPsmAU)
 
-\[screenshot of the payment methods page]
 
 You can configure their display properties, as well as define additional surcharges for each configured payment method.
 
-![](https://lh6.googleusercontent.com/LeoEKgSy2bEamveJv74P67XFhVqGkguDBN1WTyOG-bfBD4enrZ1dVKRklDOgvhe1uN3Pvf4Rq3_9GnBgWZu3OhcBigyX1GN6VIC7PjdpFGHml4ylco_5mvXxePNVNaJjhzUmFQ8cdl677G0kHtf4TYY)
+![screenshot of the payment method configuration page](https://lh6.googleusercontent.com/LeoEKgSy2bEamveJv74P67XFhVqGkguDBN1WTyOG-bfBD4enrZ1dVKRklDOgvhe1uN3Pvf4Rq3_9GnBgWZu3OhcBigyX1GN6VIC7PjdpFGHml4ylco_5mvXxePNVNaJjhzUmFQ8cdl677G0kHtf4TYY)
 
-\[screenshot of the payment method configuration page]
 
 The following payment methods provide some additional configuration:
 
@@ -240,9 +236,8 @@ Upon installation, the integration will set default status mappings between Pres
 
 These mappings will be used to transition the PrestaShop order into a status mapped to the Adyen payment state in the incoming webhook request from the Adyen API. Webhooks are triggered when there is a change to the created payment in the Adyen platform.
 
-![](https://lh6.googleusercontent.com/G_iw33_6YvNVx4tb26izRh2Q8FR6wepymnV8SiF9eEqlDs6jVK_DimJ6QqNuagWSMKP1rD4pSUDsRvsmJvYmap588dkVCbahL9E2qdzNyG4blyqLYfdI2xq12rWn3-gzk8-6YRmA5lB_QbpJ0mZY3tA)
+![screenshot of the payment status mappings configuration page](https://lh6.googleusercontent.com/G_iw33_6YvNVx4tb26izRh2Q8FR6wepymnV8SiF9eEqlDs6jVK_DimJ6QqNuagWSMKP1rD4pSUDsRvsmJvYmap588dkVCbahL9E2qdzNyG4blyqLYfdI2xq12rWn3-gzk8-6YRmA5lB_QbpJ0mZY3tA)
 
-\[screenshot of the payment status mappings configuration page]
 
 
 ## Step 6: Make test payments
@@ -291,7 +286,7 @@ You can configure the following options:
 | **Background Image**         | The background image that appears in the Component                                                                                                                                                                                  |
 | **Charity Website**          | The website URL of the charity                                                                                                                                                                                                      |
 
-![](https://lh3.googleusercontent.com/Vyjst2OkjKQbq_6uHR3Wpk45wT5pwH0LV0nGlr8UbwbQL9QESYL-elRXStKVoGouxExtmmwedypkavDbJ6ZusJ4Pv8RHyfStiHDy7RjyLikEHIQAyugxr9_OFFczV6TkI2TIc78au8MswOSEPH_aGQo)\[screenshot of Adyen Giving on the checkout page]
+![screenshot of Adyen Giving on the checkout page](https://lh3.googleusercontent.com/Vyjst2OkjKQbq_6uHR3Wpk45wT5pwH0LV0nGlr8UbwbQL9QESYL-elRXStKVoGouxExtmmwedypkavDbJ6ZusJ4Pv8RHyfStiHDy7RjyLikEHIQAyugxr9_OFFczV6TkI2TIc78au8MswOSEPH_aGQo)
 
 
 # Customer data sent from the integration
@@ -318,11 +313,10 @@ Shop events contain all integration actions that require the merchant's attentio
 
 Webhook events effectively represent a transaction log of all payments made with Adyen payment methods in the shop system.
 
-![](https://lh3.googleusercontent.com/nQRGD6JoS4KrKY5dzO5hBo_tSLhq6lsOOU2eNEfalT1h07K1-oyf6h4Y4yLRWGomFOUIkAj-3LsUi7zUTzkry0T_NvE3d909GFeyI0ypfP3JeaHpT9K1yy3j1I1zBADmR6W4fumffNKLc3Yk9Uk3OvM)
+![screenshot of the notification hub](https://lh3.googleusercontent.com/nQRGD6JoS4KrKY5dzO5hBo_tSLhq6lsOOU2eNEfalT1h07K1-oyf6h4Y4yLRWGomFOUIkAj-3LsUi7zUTzkry0T_NvE3d909GFeyI0ypfP3JeaHpT9K1yy3j1I1zBADmR6W4fumffNKLc3Yk9Uk3OvM)
 
-![](https://lh6.googleusercontent.com/txn_4H5kUDt0YmPh2fRtAC6uLe3prhzOK8zNJ8UqueqpnBNF7z9byWgJZRlhPtFRRP_B--k1e_0bg0L2X3NgMCzYgERn3eh_5HjFnltjQUbCfvSX5G2taPiK1iSfJfZzeXEUcw35nRf028X_vnxXTsY)
+![screenshot of the notification hub](https://lh6.googleusercontent.com/txn_4H5kUDt0YmPh2fRtAC6uLe3prhzOK8zNJ8UqueqpnBNF7z9byWgJZRlhPtFRRP_B--k1e_0bg0L2X3NgMCzYgERn3eh_5HjFnltjQUbCfvSX5G2taPiK1iSfJfZzeXEUcw35nRf028X_vnxXTsY)
 
-\[screenshot of the notification hub]
 
 
 # Order management
@@ -335,9 +329,8 @@ The integration extends the order details page with additional information about
 
 You can capture and/or refund Adyen payments only by amounts. Additionally, on this page you can see the full transaction history of that payment, with a timeline of all status changes on that payment.
 
-![](https://lh6.googleusercontent.com/z1Fvpb2iV_-DljFc44X6ClGyywZW6YGmYUn6Tvbe-7QZQr448Q4xSjl24orUzqrvfUQz7uX319d3cPNtxeJm_rs9_yebUE6BQtlqvevx5tgYnkM-58M3Bv9-Q2Hge1G2ZziA9u9irdmkDMCJ3ELm4Ug)
+![screenshot of the order details page](https://lh6.googleusercontent.com/z1Fvpb2iV_-DljFc44X6ClGyywZW6YGmYUn6Tvbe-7QZQr448Q4xSjl24orUzqrvfUQz7uX319d3cPNtxeJm_rs9_yebUE6BQtlqvevx5tgYnkM-58M3Bv9-Q2Hge1G2ZziA9u9irdmkDMCJ3ELm4Ug)
 
-\[screenshot of the order details page]
 
 
 # Migrating from the older version
