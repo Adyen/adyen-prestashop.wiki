@@ -383,8 +383,3 @@ We are happy to help and answer any of your questions as quickly as possible, th
 If you have encountered issue with Adyen plugin for PrestaShop, you can either:
 - [Create a GitHub issue](https://github.com/Adyen/adyen-prestashop/issues/new/choose) for a bug or feature request.
 - Contact [Adyen Support team](https://www.adyen.help/hc/en-us/requests/new?ticket_form_id=360000705420) - log into your Adyen Customer Area and raise a ticket: through the Test ([https://ca-test.adyen.com/](https://ca-test.adyen.com/)) or Live ([https://ca-live.adyen.com/](https://ca-live.adyen.com/)) environments and provide your plugin version and other relevant information, for example screenshots or logs.
-
-
-
-
-
