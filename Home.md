@@ -375,6 +375,35 @@ To benefit from all these exciting enhancements, simply update your current plug
 
 Additionally, it is strongly recommended that migration from the previous version to the new major version is performed on the test environment first.
 
+# Troubleshoot
+
+ ## Async process
+
+1. Issue: Webhook notifications remain in the queue status and orders remain in progress in the shop.
+
+Aden plugin performs most of its work in the background. In order to be able to detect and start background jobs, the {Adyen} plugin simulates long-running (background) the process by asynchronously invoking background worker.  In order to work properly with multiple asynchronous operations, the plugin needs the possibility to send a web request to itself. In order to work properly with multiple asynchronous operations, the plugin needs the possibility to send a web request to itself .
+
+**Async process URL for Prestashop**: [SHOP_URL]/module/adyenofficial/asyncprocess
+
+Please check their server configuration and configure the server so the plugin will be able to send requests to itself.
+
+
+ ## Connection issues
+
+1. Issue:  “We didn’t recognize this API key” error. 
+
+Please make sure that the API key is generated using a **merchant account** and not the company account.
+
+2. Issue:  Connecting with the merchant account gives an error in the interface 'Merchant account is not connected to the provided credentials'.
+
+Check web server configuration and verify if PHP’s $_SERVER array is empty, as Adyen’s library for verifying webhook uses $_SERVER in order to retrieve webhook’s username and password sent in the request, but if they are empty, the verification will fail. Therefore, check if the server supports and allows the creation of PHP_AUTH_USER and PHP_AUTH_PW fields ([PHP: HTTP authentication with PHP - Manual](http://php.net/manual/en/features.http-auth.php) ).
+
+Note: php-cgi under Apache does not pass HTTP Basic user/pass to PHP by default, there is a workaround for this case to work, add these lines to your .htaccess file:
+
+ RewriteCond %{HTTP:Authorization} ^(.+)$
+ RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+The plugin will pick up .htaccess-specific authorization headers.
 
 # Help
  
