@@ -57,6 +57,7 @@ Adyen PrestaShop integration supports PrestaShop versions 1.7.5.0 and up.
 - [Klarna Pay Later](https://docs.adyen.com/payment-methods/klarna)
 - [Klarna Pay over time](https://docs.adyen.com/payment-methods/klarna)
 - [Ratepay](https://docs.adyen.com/payment-methods/ratepay)
+- [Alma](https://docs.adyen.com/payment-methods/alma)
 
 
 ## Cash and ATM payment methods
