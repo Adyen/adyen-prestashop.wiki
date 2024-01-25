@@ -395,6 +395,13 @@ Please check their server configuration and configure the server so the plugin w
 
 Please make sure that the API key is generated using a **merchant account** and not the company account.
 
+To confirm that your API key is generated using a **merchant account** follow these steps in the Adyen Customer Area: 
+* Navigate to the bottom of the page within the API credential you created and expand the **Accounts** section.
+* You will see two options: **Company account and all associated merchant accounts** and **Only selected account groups and merchant accounts**. 
+* Choose **Only selected account groups and merchant accounts**, then select the specific **merchant account** 
+
+These steps ensure that the API key is associated with the desired merchant account and not the company account.
+
 2. Issue:  Connecting with the merchant account gives an error in the interface 'Merchant account is not connected to the provided credentials'.
 
 Check web server configuration and verify if PHP’s $_SERVER array is empty, as Adyen’s library for verifying webhook uses $_SERVER in order to retrieve webhook’s username and password sent in the request, but if they are empty, the verification will fail. Therefore, check if the server supports and allows the creation of PHP_AUTH_USER and PHP_AUTH_PW fields ([PHP: HTTP authentication with PHP - Manual](http://php.net/manual/en/features.http-auth.php) ).
