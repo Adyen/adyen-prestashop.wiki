@@ -52,7 +52,7 @@ Adyen PrestaShop integration supports PrestaShop versions 1.7.5.0 and up.
 ## Buy Now Pay Later
 
 - [3x 4x Oney](https://docs.adyen.com/payment-methods/oney)
-- [Afterpay](https://docs.adyen.com/payment-methods/afterpaytouch)
+- [Riverty](https://docs.adyen.com/payment-methods/riverty) - PLANNED
 - [Clearpay](https://docs.adyen.com/payment-methods/clearpay)
 - [Klarna Pay Later](https://docs.adyen.com/payment-methods/klarna)
 - [Klarna Pay over time](https://docs.adyen.com/payment-methods/klarna)
