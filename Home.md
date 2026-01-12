@@ -2,7 +2,7 @@
 
 # Supported versions
 
-Adyen PrestaShop integration supports PrestaShop versions 1.7.5.0 and up.
+Adyen PrestaShop integration supports PrestaShop versions 1.7.5.0 to 8.2.3.
 
 
 # Supported features
